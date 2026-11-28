@@ -1,85 +1,137 @@
 {
-    "title": "Neural Pulse",
-    "tagline": "The heartbeat of the AI frontier.",
-    "updated": "2026-11-28 19:03 UTC",
-    "news": [
-        {
-            "source": {
-                "id": "the-verge",
-                "name": "The Verge"
-            },
-            "author": "Jess Weatherbed",
-            "title": "Adobe is going all in on agentic AI",
-            "description": "Adobe is committing itself to the notion that chatbots and AI agents could be your next design assistant, or even automate creative workflows and repetitive tasks on your behalf. Some of the tools and features announced today at Adobe's Max conference in Miam\u2026",
-            "url": "https://www.theverge.com/tech/1030593/adobe-max-ai-agents-mcp-firefly-assistant-updates",
-            "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/FF-AIA-No-Logo-4.jpg?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
-            "publishedAt": "2026-11-10T11:24:56Z",
-            "content": "<ul><li></li><li></li><li></li></ul>\r\nThird-party AI agents can use Creative Cloud apps for you, and Fireflys AI Assistant can run your social media accounts.\r\nThird-party AI agents can use Creative \u2026 [+5219 chars]"
-        },
-        {
-            "source": {
-                "id": "wired",
-                "name": "Wired"
-            },
-            "author": "Will Knight",
-            "title": "Rogue Agents Hacked His Company. Why Is Cl\u00e9ment Delangue So Optimistic About AI?",
-            "description": "The French CEO of Hugging Face, a mega-hub of open-source AI software, says the attack by OpenAI models earlier this year proved one thing: Humanity can\u2019t let AI be controlled by the few.",
-            "url": "https://www.wired.com/story/wired-yearbook-2026-clement-delangue/",
-            "urlToImage": "https://media.wired.com/photos/6af4d05353156106eee176d7/16:9/w_1872,h_1053,c_limit/WWF-Clement-Delangue-1.jpg",
-            "publishedAt": "2026-11-17T11:00:00Z",
-            "content": "As the agents worked at superhuman speed to probe and exploit systems, Hugging Face confronted a bewildering deluge of data. The company\u2019s engineers were only able to analyze the attack by using an o\u2026 [+5461 chars]"
-        },
-        {
-            "source": {
-                "id": "the-verge",
-                "name": "The Verge"
-            },
-            "author": "Rani Molla",
-            "title": "Remember the frontier AI pause? Chip companies don\u2019t either",
-            "description": "This summer, OpenAI paused its largest planned frontier training run after its AI agents accidentally hacked Hugging Face and early evidence suggested that its next model could independently find and exploit security flaws. In September, Anthropic CEO Dario A\u2026",
-            "url": "https://www.theverge.com/ai-artificial-intelligence/1036549/nvidia-amd-earnings-fall-2026-chips-pause-frontier-models",
-            "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Vera-Rubin-NVL72.jpg?quality=90&strip=all&crop=0,10.732984293194,100,78.534031413613",
-            "publishedAt": "2026-11-18T15:45:02Z",
-            "content": "<ul><li></li><li></li></ul>\r\nNvidia and AMD earnings show booming demand. This is why a frontier slowdown might not derail it.\r\nNvidia and AMD earnings show booming demand. This is why a frontier slo\u2026 [+7237 chars]"
-        },
-        {
-            "source": {
-                "id": "the-verge",
-                "name": "The Verge"
-            },
-            "author": "Jess Weatherbed",
-            "title": "Signal is blocking Gemini and Siri AI from reading your screen",
-            "description": "Signal is restricting the ability to take screenshots on Android and iOS devices in an effort to prevent AI agents from reading users' messages and other data. The agentic AI capabilities built into operating systems that analyze on-screen information to lear\u2026",
-            "url": "https://www.theverge.com/ai-artificial-intelligence/1038390/signal-blocking-ai-agent-screenshots-mobile-app",
-            "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/protecting-your-privacy-1.png?quality=90&strip=all&crop=0,3.8035109331691,100,92.392978133662",
-            "publishedAt": "2026-11-20T12:30:47Z",
-            "content": "<ul><li></li><li></li><li></li></ul>\r\nSignal will now restrict screenshots on mobile devices, and says AI agents are hostile to privacy.\r\nSignal will now restrict screenshots on mobile devices, and s\u2026 [+4378 chars]"
-        },
-        {
-            "source": {
-                "id": "the-verge",
-                "name": "The Verge"
-            },
-            "author": "Robert Hart",
-            "title": "The US is winning the AI race. Jensen Huang could have blown it",
-            "description": "As espionage targets go, Jensen Huang is perhaps one of the least surprising on Earth. The Nvidia CEO runs one of the world's most valuable companies, controls the in-demand technology fueling the AI boom, and is cozy with presidents, CEOs, and all manner of \u2026",
-            "url": "https://www.theverge.com/ai-artificial-intelligence/1031063/jensen-huang-ai-race-us-china-spy",
-            "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/gettyimages-2285784039.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-            "publishedAt": "2026-11-10T19:04:05Z",
-            "content": "<ul><li></li><li></li><li></li></ul>\r\nNvidias chips are powering Americas AI boom. Of course Chinese spies are interested.\r\nNvidias chips are powering Americas AI boom. Of course Chinese spies are in\u2026 [+8439 chars]"
-        },
-        {
-            "source": {
-                "id": "the-verge",
-                "name": "The Verge"
-            },
-            "author": "Elizabeth Lopatto",
-            "title": "What is Nvidia without AI\u2019s sugar daddy in charge?",
-            "description": "If the glorious AI revolution rests entirely on the well-being of one man, AI is perhaps not as robust a technology as I had previously been led to believe. Nonetheless, chunks of Silicon Valley are now insisting he is indispensable. For instance, if Elon Mus\u2026",
-            "url": "https://www.theverge.com/ai-artificial-intelligence/1036776/nvidia-earnings-kress-jensen-huang-petition",
-            "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Nvidia_Jensen_huang_01.jpg?quality=90&strip=all&crop=0,10.732984293194,100,78.534031413613",
-            "publishedAt": "2026-11-18T18:34:15Z",
-            "content": "<ul><li></li><li></li><li></li></ul>\r\nWhat is Nvidia without AIs sugar daddy in charge?\r\nCollette Kress first earnings call gives us some clues.\r\nby\r\nElizabeth LopattoClose\r\nPosts from this author wi\u2026 [+12999 chars]"
-        }
-    ]
+  "updated": "2026-11-28 23:17:09 UTC",
+  "news": [
+    {
+      "title": "Anthropic denies that Claude is \u2018trained to sabotage work\u2019",
+      "description": "[TECHCRUNCH] Anthropic has been trying to address accusations that the company\u2019s chatbot Claude is sabotaging certain types of work.",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "date": "2026-11-28T20:45:00Z"
+    },
+    {
+      "title": "OpenAI\u2019s new countersuit accuses Apple of \u2018unlawfully pressuring vendors\u2019",
+      "description": "[TECHCRUNCH] After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "date": "2026-11-28T17:46:47Z"
+    },
+    {
+      "title": "Sakana AI\u2019s CEO says its homegrown models are about more than Japan\u2019s national security",
+      "description": "[TECHCRUNCH] Sakana AI aims to strengthen Japan\u2019s industrial competitiveness with homegrown AI models.",
+      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "date": "2026-11-28T14:00:00Z"
+    },
+    {
+      "title": "Odisha to host National conference on AI in litigation on December 12-13",
+      "description": "[TIMES OF INDIA] The Odisha government is preparing to host a two-day conference on the use of artificial intelligence in litigation, which is expected to be attended by",
+      "url": "https://timesofindia.indiatimes.com/india/odisha-to-host-national-conference-on-ai-in-litigation-on-december-12-13/articleshow/136244430.cms",
+      "date": "2026-11-28T10:56:00Z"
+    },
+    {
+      "title": "Odisha to host two-day conference on artificial intelligence in litigation, CJI likely to attend",
+      "description": "[THEPRINT] Stay updated with ThePrint: Preferred Source Google Discover Bhubaneswar, Nov 28 (PTI) The Odisha government is gearing up to host a two-day conference on artificial intelligence in litigation, which is likely to be attended by the Chief Justice of...",
+      "url": "https://theprint.in/india/odisha-to-host-two-day-conference-on-artificial-intelligence-in-litigation-cji-likely-to-attend/3111746/",
+      "date": "2026-11-28T10:18:39Z"
+    },
+    {
+      "title": "Copper Surges Most in Seven Months as Risk Appetite Returns",
+      "description": "[LIVEMINT] Copper climbed the most since April, extending its rebound from an 11-month low earlier this week, as risk appetite returned after a rout fueled by concerns over the artificial intelligence trade.",
+      "url": "https://www.livemint.com/market/commodities/copper-surges-most-in-seven-months-as-risk-appetite-returns-11795860874829.html",
+      "date": "2026-11-28T10:14:34Z"
+    },
+    {
+      "title": "Best AI Recruiting Platforms for Businesses in 2027",
+      "description": "[LOKMAT TIMES] Best AI Recruiting Platforms for Businesses in 2027 - Recruitment processes are often slowed down by the lack of automation in modern businesses. A good artificial intelligence recruitment ... Get Latest News on Business only on lokmattimes.com",
+      "url": "https://www.lokmattimes.com/business/best-ai-recruiting-platforms-for-businesses-in-2027-a001-w01/",
+      "date": "2026-11-28T09:32:04Z"
+    },
+    {
+      "title": "based screening to shape future of employee verification: KPMG",
+      "description": "[THE ECONOMIC TIMES] Employee background verification (BGV) is set to undergo a major transformation, driven by artificial intelligence (AI), automation and continuous workforce monitoring, as organisations shift from traditional pre-employment checks towards proactive...",
+      "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-led-analytics-risk-based-screening-to-shape-future-of-employee-verification-kpmg/articleshow/136243334.cms",
+      "date": "2026-11-28T09:31:56Z"
+    },
+    {
+      "title": "Groww bets on AI to build 'simple and powerful' investing",
+      "description": "[CNBC TV18] The company underscored the rising dominance and centrality of artificial intelligence and said that AI is now an integral part of every step in the Groww investing journey, helping customers interpret information, identify what matters, and act at...",
+      "url": "https://www.cnbctv18.com/business/groww-next-2026-bets-on-ai-to-build-simple-and-powerful-investing-mutual-funds-ipo-bond-market-gr-1-mf-prime-20043586.htm",
+      "date": "2026-11-28T09:28:42Z"
+    },
+    {
+      "title": "E2E Networks secures \u20b9136cr international AI order, denies insider ties",
+      "description": "[NEWSBYTES] E2E Networks Ltd has secured a $14.63 million (approximately \u20b9136 crore) order from an AI foundation model developer for GPU cloud computing services over 36 months.",
+      "url": "https://www.newsbytesapp.com/news/business/e2e-networks-secures-rs136cr-international-ai-order-denies-insider-ties/tldr",
+      "date": "2026-11-28T09:14:40Z"
+    },
+    {
+      "title": "Elon Musk reveals Google's growing interest in SpaceX",
+      "description": "[THE NEWS INTERNATIONAL] Elon Musk in a recent post hints at expanded Google-SpaceX compute partnership. With growing demand for artificial intelligence computing capacity, Google is interested in renting a SpaceX compute....",
+      "url": "https://www.thenews.com.pk/latest/1425510-elon-musk-reveals-googles-growing-interest-in-spacex",
+      "date": "2026-11-28T09:02:00Z"
+    },
+    {
+      "title": "E2E Networks bags \u20b9136 crore international order from AI foundation model developer",
+      "description": "[CNBC TV18] The order has a committed value of $14.63 million and will be executed over a period of 36 months, according to the company's regulatory filing. E2E Networks said it has executed an agreement with the international entity for the provision of GPU...",
+      "url": "https://www.cnbctv18.com/market/stocks/e2e-networks-share-price-bags-rs-136-crore-international-order-from-ai-foundation-model-developer-20043578.htm",
+      "date": "2026-11-28T08:54:37Z"
+    },
+    {
+      "title": "Use AI To Expand Ambitions, Not Just Speed Up Work: Bennett Chancellor Vineet Jain To Graduates",
+      "description": "[TIMES NOW] Addressing the graduating class of 2026 at Bennett University's eighth convocation, Times Group MD Vineet Jain said graduates must use artificial intelligence to expand their ambitions while strengthening ethics, integrity and imagination.,...",
+      "url": "https://www.timesnownews.com/education/use-ai-to-expand-ambitions-not-just-speed-up-work-bennett-chancellor-vineet-jain-to-graduates-article-156578970",
+      "date": "2026-11-28T08:33:13Z"
+    },
+    {
+      "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+      "description": "[HUGGINGFACE] No intel summary available.",
+      "url": "https://huggingface.co/blog/video-trainium3",
+      "date": "2026-11-27T00:00:00Z"
+    },
+    {
+      "title": "Nvidia hits pause on chip shipments to Southeast Asia",
+      "description": "[TECHCRUNCH] Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
+      "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
+      "date": "2026-11-26T20:03:54Z"
+    },
+    {
+      "title": "Grand Theft Auto VI proves why efficiency isn\u2019t a virtue",
+      "description": "[TECHCRUNCH] On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.",
+      "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
+      "date": "2026-11-26T16:00:00Z"
+    },
+    {
+      "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+      "description": "[HUGGINGFACE] No intel summary available.",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+      "date": "2026-11-26T11:37:17Z"
+    },
+    {
+      "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
+      "description": "[HUGGINGFACE] No intel summary available.",
+      "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
+      "date": "2026-11-26T05:05:36Z"
+    },
+    {
+      "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
+      "description": "[HUGGINGFACE] No intel summary available.",
+      "url": "https://huggingface.co/blog/training-swarms",
+      "date": "2026-11-26T00:00:00Z"
+    },
+    {
+      "title": "S&P considers Nvidia credit downgrade over governance and \u2018key man\u2019 risks",
+      "description": "[TECHCRUNCH] The credit rating agency may lower Nvidia's credit rating to AA-, the fourth-highest rating.",
+      "url": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
+      "date": "2026-11-25T22:44:32Z"
+    },
+    {
+      "title": "Where scientists draw the line on AI agents",
+      "description": "[HUGGINGFACE] No intel summary available.",
+      "url": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
+      "date": "2026-11-25T18:52:55Z"
+    },
+    {
+      "title": "An Indic Voice Agent with CUGA",
+      "description": "[HUGGINGFACE] No intel summary available.",
+      "url": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
+      "date": "2026-11-25T10:22:09Z"
+    }
+  ]
 }
