@@ -1,111 +1,137 @@
 {
-    "title": "Neural Pulse",
-    "tagline": "The heartbeat of the AI frontier.",
-    "updated": "2026-12-04 19:50 UTC",
-    "news": [
-        {
-            "source": {
-                "id": "the-verge",
-                "name": "The Verge"
-            },
-            "author": "Jess Weatherbed",
-            "title": "Adobe is going all in on agentic AI",
-            "description": "Adobe is committing itself to the notion that chatbots and AI agents could be your next design assistant, or even automate creative workflows and repetitive tasks on your behalf. Some of the tools and features announced today at Adobe's Max conference in Miam\u2026",
-            "url": "https://www.theverge.com/tech/1030593/adobe-max-ai-agents-mcp-firefly-assistant-updates",
-            "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/FF-AIA-No-Logo-4.jpg?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
-            "publishedAt": "2026-11-10T11:24:56Z",
-            "content": "<ul><li></li><li></li><li></li></ul>\r\nThird-party AI agents can use Creative Cloud apps for you, and Fireflys AI Assistant can run your social media accounts.\r\nThird-party AI agents can use Creative \u2026 [+5219 chars]"
-        },
-        {
-            "source": {
-                "id": "wired",
-                "name": "Wired"
-            },
-            "author": "Will Knight",
-            "title": "Rogue Agents Hacked His Company. Why Is Cl\u00e9ment Delangue So Optimistic About AI?",
-            "description": "The French CEO of Hugging Face, a mega-hub of open-source AI software, says the attack by OpenAI models earlier this year proved one thing: Humanity can\u2019t let AI be controlled by the few.",
-            "url": "https://www.wired.com/story/wired-yearbook-2026-clement-delangue/",
-            "urlToImage": "https://media.wired.com/photos/6af4d05353156106eee176d7/16:9/w_1872,h_1053,c_limit/WWF-Clement-Delangue-1.jpg",
-            "publishedAt": "2026-11-17T11:00:00Z",
-            "content": "As the agents worked at superhuman speed to probe and exploit systems, Hugging Face confronted a bewildering deluge of data. The company\u2019s engineers were only able to analyze the attack by using an o\u2026 [+5461 chars]"
-        },
-        {
-            "source": {
-                "id": "the-verge",
-                "name": "The Verge"
-            },
-            "author": "Rani Molla",
-            "title": "Remember the frontier AI pause? Chip companies don\u2019t either",
-            "description": "This summer, OpenAI paused its largest planned frontier training run after its AI agents accidentally hacked Hugging Face and early evidence suggested that its next model could independently find and exploit security flaws. In September, Anthropic CEO Dario A\u2026",
-            "url": "https://www.theverge.com/ai-artificial-intelligence/1036549/nvidia-amd-earnings-fall-2026-chips-pause-frontier-models",
-            "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Vera-Rubin-NVL72.jpg?quality=90&strip=all&crop=0,10.732984293194,100,78.534031413613",
-            "publishedAt": "2026-11-18T15:45:02Z",
-            "content": "<ul><li></li><li></li></ul>\r\nNvidia and AMD earnings show booming demand. This is why a frontier slowdown might not derail it.\r\nNvidia and AMD earnings show booming demand. This is why a frontier slo\u2026 [+7237 chars]"
-        },
-        {
-            "source": {
-                "id": "wired",
-                "name": "Wired"
-            },
-            "author": "Will Knight",
-            "title": "Amazon Says Its Open-Weight Ergo AI Model Is the \u2018Most Capable\u2019 to Date",
-            "description": "Ergo gives the US a homegrown open-weight model to compete with both China and proprietary AI labs.",
-            "url": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
-            "urlToImage": "https://media.wired.com/photos/6b0f028f18a8cf8c7ea0605b/16:9/w_2048,h_1152,c_limit/image%20(1).png",
-            "publishedAt": "2026-12-01T17:35:16Z",
-            "content": "Amazon today released what it claims is one of the world\u2019s most capable open-weight AI models to date, good enough to rival Chinese competitors\u2014and provide a powerful stateside alternative to OpenAI\u2019\u2026 [+5743 chars]"
-        },
-        {
-            "source": {
-                "id": "wired",
-                "name": "Wired"
-            },
-            "author": "Anthony Lydgate",
-            "title": "AI Has So Many Problems. Local AI Might Solve Them All",
-            "description": "Sick of worrying about hacks and privacy breaches and everything else bedeviling modern AI? Run your models locally instead\u2014free of corporate control.",
-            "url": "https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all/",
-            "urlToImage": "https://media.wired.com/photos/6b06f4d2c3af37e5a5191f64/16:9/w_2208,h_1242,c_limit/Local-AI-still.jpg",
-            "publishedAt": "2026-12-02T11:00:00Z",
-            "content": "\u201cUsually when people mention the incident, they just focus on \u2018Oh wow, agents can now hack,\u2019\u201d Loubna Ben Allal says. But Ben Allal, a research engineer at Hugging Face, is one of many who argue that \u2026 [+16268 chars]"
-        },
-        {
-            "source": {
-                "id": "the-verge",
-                "name": "The Verge"
-            },
-            "author": "Jess Weatherbed",
-            "title": "Signal is blocking Gemini and Siri AI from reading your screen",
-            "description": "Signal is restricting the ability to take screenshots on Android and iOS devices in an effort to prevent AI agents from reading users' messages and other data. The agentic AI capabilities built into operating systems that analyze on-screen information to lear\u2026",
-            "url": "https://www.theverge.com/ai-artificial-intelligence/1038390/signal-blocking-ai-agent-screenshots-mobile-app",
-            "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/protecting-your-privacy-1.png?quality=90&strip=all&crop=0,3.8035109331691,100,92.392978133662",
-            "publishedAt": "2026-11-20T12:30:47Z",
-            "content": "<ul><li></li><li></li><li></li></ul>\r\nSignal will now restrict screenshots on mobile devices, and says AI agents are hostile to privacy.\r\nSignal will now restrict screenshots on mobile devices, and s\u2026 [+4378 chars]"
-        },
-        {
-            "source": {
-                "id": "the-verge",
-                "name": "The Verge"
-            },
-            "author": "Robert Hart",
-            "title": "The US is winning the AI race. Jensen Huang could have blown it",
-            "description": "As espionage targets go, Jensen Huang is perhaps one of the least surprising on Earth. The Nvidia CEO runs one of the world's most valuable companies, controls the in-demand technology fueling the AI boom, and is cozy with presidents, CEOs, and all manner of \u2026",
-            "url": "https://www.theverge.com/ai-artificial-intelligence/1031063/jensen-huang-ai-race-us-china-spy",
-            "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/gettyimages-2285784039.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-            "publishedAt": "2026-11-10T19:04:05Z",
-            "content": "<ul><li></li><li></li><li></li></ul>\r\nNvidias chips are powering Americas AI boom. Of course Chinese spies are interested.\r\nNvidias chips are powering Americas AI boom. Of course Chinese spies are in\u2026 [+8439 chars]"
-        },
-        {
-            "source": {
-                "id": "the-verge",
-                "name": "The Verge"
-            },
-            "author": "Elizabeth Lopatto",
-            "title": "What is Nvidia without AI\u2019s sugar daddy in charge?",
-            "description": "If the glorious AI revolution rests entirely on the well-being of one man, AI is perhaps not as robust a technology as I had previously been led to believe. Nonetheless, chunks of Silicon Valley are now insisting he is indispensable. For instance, if Elon Mus\u2026",
-            "url": "https://www.theverge.com/ai-artificial-intelligence/1036776/nvidia-earnings-kress-jensen-huang-petition",
-            "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Nvidia_Jensen_huang_01.jpg?quality=90&strip=all&crop=0,10.732984293194,100,78.534031413613",
-            "publishedAt": "2026-11-18T18:34:15Z",
-            "content": "<ul><li></li><li></li><li></li></ul>\r\nWhat is Nvidia without AIs sugar daddy in charge?\r\nCollette Kress first earnings call gives us some clues.\r\nby\r\nElizabeth LopattoClose\r\nPosts from this author wi\u2026 [+12999 chars]"
-        }
-    ]
+  "updated": "2026-12-05 00:34:29 UTC",
+  "news": [
+    {
+      "title": "OpenAI\u2019s annualized revenue reportedly hovers at $50B",
+      "description": "[TECHCRUNCH] Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "date": "2026-12-05T00:14:47Z"
+    },
+    {
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "description": "[TECHCRUNCH] You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "date": "2026-12-04T22:07:35Z"
+    },
+    {
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "description": "[TECHCRUNCH] OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "date": "2026-12-04T21:02:42Z"
+    },
+    {
+      "title": "Jensen Huang\u2019s testimony has made Nvidia\u2019s mess a lot bigger",
+      "description": "[TECHCRUNCH] Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
+      "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+      "date": "2026-12-04T18:52:15Z"
+    },
+    {
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "description": "[HUGGINGFACE] No intel summary available.",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "date": "2026-12-04T15:30:06Z"
+    },
+    {
+      "title": "The biggest obstacle to runaway AI is paying for compute",
+      "description": "[TECHCRUNCH] A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+      "date": "2026-12-04T13:00:00Z"
+    },
+    {
+      "title": "Post-Quantum Calls for Immediate Deployment of Quantum-Safe Security as AI Advances Accelerate Cryptographic Threats",
+      "description": "[THE EXPOSITOR] The convergence of artificial intelligence, quantum computing and increasingly sophisticated cyberattacks requires a fundamental reassessment of how",
+      "url": "https://www.brantfordexpositor.ca/press-releases/business-wire/post-quantum-calls-for-immediate-deployment-of-quantum-safe-security-as-ai-advances-accelerate-cryptographic-threats/",
+      "date": "2026-12-04T12:26:30Z"
+    },
+    {
+      "title": "Post-Quantum Calls for Immediate Deployment of Quantum-Safe Security as AI Advances Accelerate Cryptographic Threats",
+      "description": "[THE NORTH BAY NUGGET] The convergence of artificial intelligence, quantum computing and increasingly sophisticated cyberattacks requires a fundamental reassessment of how",
+      "url": "https://www.nugget.ca/press-releases/business-wire/post-quantum-calls-for-immediate-deployment-of-quantum-safe-security-as-ai-advances-accelerate-cryptographic-threats/",
+      "date": "2026-12-04T12:26:23Z"
+    },
+    {
+      "title": "Post-Quantum Calls for Immediate Deployment of Quantum-Safe Security as AI Advances Accelerate Cryptographic Threats",
+      "description": "[THE LONDON FREE PRESS] The convergence of artificial intelligence, quantum computing and increasingly sophisticated cyberattacks requires a fundamental reassessment of how",
+      "url": "https://lfpress.com/press-releases/business-wire/post-quantum-calls-for-immediate-deployment-of-quantum-safe-security-as-ai-advances-accelerate-cryptographic-threats/",
+      "date": "2026-12-04T12:26:17Z"
+    },
+    {
+      "title": "Post-Quantum Calls for Immediate Deployment of Quantum-Safe Security as AI Advances Accelerate Cryptographic Threats",
+      "description": "[THE KINGSTON WHIG-STANDARD] The convergence of artificial intelligence, quantum computing and increasingly sophisticated cyberattacks requires a fundamental reassessment of how",
+      "url": "https://www.thewhig.com/press-releases/business-wire/post-quantum-calls-for-immediate-deployment-of-quantum-safe-security-as-ai-advances-accelerate-cryptographic-threats/",
+      "date": "2026-12-04T12:26:13Z"
+    },
+    {
+      "title": "Post-Quantum Calls for Immediate Deployment of Quantum-Safe Security as AI Advances Accelerate Cryptographic Threats",
+      "description": "[FINANCIAL POST] The convergence of artificial intelligence, quantum computing and increasingly sophisticated cyberattacks requires a fundamental reassessment of how",
+      "url": "https://financialpost.com/press-releases/business-wire/post-quantum-calls-for-immediate-deployment-of-quantum-safe-security-as-ai-advances-accelerate-cryptographic-threats/",
+      "date": "2026-12-04T12:26:02Z"
+    },
+    {
+      "title": "Post-Quantum Calls for Immediate Deployment of Quantum-Safe Security as AI Advances Accelerate Cryptographic Threats",
+      "description": "[NATIONAL POST] The convergence of artificial intelligence, quantum computing and increasingly sophisticated cyberattacks requires a fundamental reassessment of how",
+      "url": "https://nationalpost.com/press-releases/business-wire/post-quantum-calls-for-immediate-deployment-of-quantum-safe-security-as-ai-advances-accelerate-cryptographic-threats/",
+      "date": "2026-12-04T12:26:00Z"
+    },
+    {
+      "title": "India, UK can lead global efforts to shape AI for good, strengthen semiconductor cooperation: UK AI Minister",
+      "description": "[THE ECONOMIC TIMES] India and the UK are forging strategic alliances in semiconductor innovation and artificial intelligence. During discussions, UK AI Minister Kanishka Narayan stressed the importance of joint efforts in boosting technological progress. Their focus is...",
+      "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/india-uk-can-lead-global-efforts-to-shape-ai-for-good-strengthen-semiconductor-cooperation-uk-ai-minister/articleshow/136453366.cms",
+      "date": "2026-12-04T12:15:59Z"
+    },
+    {
+      "title": "A week after Elon Musk 'heard' AI cracked the code protecting banks, the US government confirmed AI found security flaws; now Musk says: There is no immediate risk to your bank account or...",
+      "description": "[TIMES OF INDIA] Elon Musk now says there is no immediate risk to your bank account or cryptocurrency, days after he helped fuel fears that artificial intelligence had",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/a-week-after-elon-musk-heard-ai-cracked-the-code-protecting-banks-the-us-government-confirmed-ai-found-security-flaws-now-musk-says-there-is-no-immediate-risk-to-your-bank-account-or-/articleshow/136453351.cms",
+      "date": "2026-12-04T12:15:00Z"
+    },
+    {
+      "title": "Reform's '30p' Lee Anderson solves 'existential threat' of AI with baffling 'password' claim",
+      "description": "[THE DAILY STAR] Never fear, Lee Anderson is here, and he's seemingly solved the 'existential threat' posed to the world by artificial intelligence by just . . . changing your password",
+      "url": "https://www.dailystar.co.uk/news/latest-news/reforms-30p-lee-anderson-solves-37945096",
+      "date": "2026-12-04T12:08:04Z"
+    },
+    {
+      "title": "WATCH LIVE: Trump speaks at Arizona computer chip factory groundbreaking in wake of Nvidia scrutiny",
+      "description": "[PBS NEWS] President Donald Trump plans to visit a computer chip factory in Arizona on Friday to highlight Taiwan Semiconductor Manufacturing Company\u2019s ambitious U.S. expansion plans as he stakes his economic policy on growing the artificial intelligence...",
+      "url": "https://www.pbs.org/newshour/politics/watch-live-trump-speaks-at-arizona-computer-chip-factory-groundbreaking-in-wake-of-nvidia-scrutiny",
+      "date": "2026-12-04T11:35:06Z"
+    },
+    {
+      "title": "Nvidia CEO Jensen Huang\u2019s credibility takes a beating in the Senate",
+      "description": "[TECHCRUNCH] Senators from both parties challenged Nvidia CEO Jensen Huang\u2019s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "date": "2026-12-04T00:35:52Z"
+    },
+    {
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "description": "[HUGGINGFACE] No intel summary available.",
+      "url": "https://huggingface.co/blog/qwen4",
+      "date": "2026-12-04T00:00:00Z"
+    },
+    {
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "description": "[HUGGINGFACE] No intel summary available.",
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "date": "2026-12-03T15:55:32Z"
+    },
+    {
+      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "description": "[HUGGINGFACE] No intel summary available.",
+      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "date": "2026-12-03T05:01:31Z"
+    },
+    {
+      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "description": "[HUGGINGFACE] No intel summary available.",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "date": "2026-12-02T15:06:47Z"
+    },
+    {
+      "title": "Voice Code Bench joins the Open ASR Leaderboard",
+      "description": "[HUGGINGFACE] No intel summary available.",
+      "url": "https://huggingface.co/blog/voice-code-bench",
+      "date": "2026-12-02T00:00:00Z"
+    }
+  ]
 }
