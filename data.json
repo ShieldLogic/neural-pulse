@@ -1,111 +1,137 @@
 {
-    "title": "Neural Pulse",
-    "tagline": "The heartbeat of the AI frontier.",
-    "updated": "2026-12-06 19:27 UTC",
-    "news": [
-        {
-            "source": {
-                "id": "the-verge",
-                "name": "The Verge"
-            },
-            "author": "Jess Weatherbed",
-            "title": "Adobe is going all in on agentic AI",
-            "description": "Adobe is committing itself to the notion that chatbots and AI agents could be your next design assistant, or even automate creative workflows and repetitive tasks on your behalf. Some of the tools and features announced today at Adobe's Max conference in Miam\u2026",
-            "url": "https://www.theverge.com/tech/1030593/adobe-max-ai-agents-mcp-firefly-assistant-updates",
-            "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/FF-AIA-No-Logo-4.jpg?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
-            "publishedAt": "2026-11-10T11:24:56Z",
-            "content": "<ul><li></li><li></li><li></li></ul>\r\nThird-party AI agents can use Creative Cloud apps for you, and Fireflys AI Assistant can run your social media accounts.\r\nThird-party AI agents can use Creative \u2026 [+5219 chars]"
-        },
-        {
-            "source": {
-                "id": "wired",
-                "name": "Wired"
-            },
-            "author": "Will Knight",
-            "title": "Rogue Agents Hacked His Company. Why Is Cl\u00e9ment Delangue So Optimistic About AI?",
-            "description": "The French CEO of Hugging Face, a mega-hub of open-source AI software, says the attack by OpenAI models earlier this year proved one thing: Humanity can\u2019t let AI be controlled by the few.",
-            "url": "https://www.wired.com/story/wired-yearbook-2026-clement-delangue/",
-            "urlToImage": "https://media.wired.com/photos/6af4d05353156106eee176d7/16:9/w_1872,h_1053,c_limit/WWF-Clement-Delangue-1.jpg",
-            "publishedAt": "2026-11-17T11:00:00Z",
-            "content": "As the agents worked at superhuman speed to probe and exploit systems, Hugging Face confronted a bewildering deluge of data. The company\u2019s engineers were only able to analyze the attack by using an o\u2026 [+5461 chars]"
-        },
-        {
-            "source": {
-                "id": "the-verge",
-                "name": "The Verge"
-            },
-            "author": "Rani Molla",
-            "title": "Remember the frontier AI pause? Chip companies don\u2019t either",
-            "description": "This summer, OpenAI paused its largest planned frontier training run after its AI agents accidentally hacked Hugging Face and early evidence suggested that its next model could independently find and exploit security flaws. In September, Anthropic CEO Dario A\u2026",
-            "url": "https://www.theverge.com/ai-artificial-intelligence/1036549/nvidia-amd-earnings-fall-2026-chips-pause-frontier-models",
-            "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Vera-Rubin-NVL72.jpg?quality=90&strip=all&crop=0,10.732984293194,100,78.534031413613",
-            "publishedAt": "2026-11-18T15:45:02Z",
-            "content": "<ul><li></li><li></li></ul>\r\nNvidia and AMD earnings show booming demand. This is why a frontier slowdown might not derail it.\r\nNvidia and AMD earnings show booming demand. This is why a frontier slo\u2026 [+7237 chars]"
-        },
-        {
-            "source": {
-                "id": "wired",
-                "name": "Wired"
-            },
-            "author": "Will Knight",
-            "title": "Amazon Says Its Open-Weight Ergo AI Model Is the \u2018Most Capable\u2019 to Date",
-            "description": "Ergo gives the US a homegrown open-weight model to compete with both China and proprietary AI labs.",
-            "url": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
-            "urlToImage": "https://media.wired.com/photos/6b0f028f18a8cf8c7ea0605b/16:9/w_2048,h_1152,c_limit/image%20(1).png",
-            "publishedAt": "2026-12-01T17:35:16Z",
-            "content": "Amazon today released what it claims is one of the world\u2019s most capable open-weight AI models to date, good enough to rival Chinese competitors\u2014and provide a powerful stateside alternative to OpenAI\u2019\u2026 [+5743 chars]"
-        },
-        {
-            "source": {
-                "id": "wired",
-                "name": "Wired"
-            },
-            "author": "Anthony Lydgate",
-            "title": "AI Has So Many Problems. Local AI Might Solve Them All",
-            "description": "Sick of worrying about hacks and privacy breaches and everything else bedeviling modern AI? Run your models locally instead\u2014free of corporate control.",
-            "url": "https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all/",
-            "urlToImage": "https://media.wired.com/photos/6b06f4d2c3af37e5a5191f64/16:9/w_2208,h_1242,c_limit/Local-AI-still.jpg",
-            "publishedAt": "2026-12-02T11:00:00Z",
-            "content": "\u201cUsually when people mention the incident, they just focus on \u2018Oh wow, agents can now hack,\u2019\u201d Loubna Ben Allal says. But Ben Allal, a research engineer at Hugging Face, is one of many who argue that \u2026 [+16268 chars]"
-        },
-        {
-            "source": {
-                "id": "the-verge",
-                "name": "The Verge"
-            },
-            "author": "Jess Weatherbed",
-            "title": "Signal is blocking Gemini and Siri AI from reading your screen",
-            "description": "Signal is restricting the ability to take screenshots on Android and iOS devices in an effort to prevent AI agents from reading users' messages and other data. The agentic AI capabilities built into operating systems that analyze on-screen information to lear\u2026",
-            "url": "https://www.theverge.com/ai-artificial-intelligence/1038390/signal-blocking-ai-agent-screenshots-mobile-app",
-            "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/protecting-your-privacy-1.png?quality=90&strip=all&crop=0,3.8035109331691,100,92.392978133662",
-            "publishedAt": "2026-11-20T12:30:47Z",
-            "content": "<ul><li></li><li></li><li></li></ul>\r\nSignal will now restrict screenshots on mobile devices, and says AI agents are hostile to privacy.\r\nSignal will now restrict screenshots on mobile devices, and s\u2026 [+4378 chars]"
-        },
-        {
-            "source": {
-                "id": "the-verge",
-                "name": "The Verge"
-            },
-            "author": "Robert Hart",
-            "title": "The US is winning the AI race. Jensen Huang could have blown it",
-            "description": "As espionage targets go, Jensen Huang is perhaps one of the least surprising on Earth. The Nvidia CEO runs one of the world's most valuable companies, controls the in-demand technology fueling the AI boom, and is cozy with presidents, CEOs, and all manner of \u2026",
-            "url": "https://www.theverge.com/ai-artificial-intelligence/1031063/jensen-huang-ai-race-us-china-spy",
-            "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/gettyimages-2285784039.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-            "publishedAt": "2026-11-10T19:04:05Z",
-            "content": "<ul><li></li><li></li><li></li></ul>\r\nNvidias chips are powering Americas AI boom. Of course Chinese spies are interested.\r\nNvidias chips are powering Americas AI boom. Of course Chinese spies are in\u2026 [+8439 chars]"
-        },
-        {
-            "source": {
-                "id": "the-verge",
-                "name": "The Verge"
-            },
-            "author": "Elizabeth Lopatto",
-            "title": "What is Nvidia without AI\u2019s sugar daddy in charge?",
-            "description": "If the glorious AI revolution rests entirely on the well-being of one man, AI is perhaps not as robust a technology as I had previously been led to believe. Nonetheless, chunks of Silicon Valley are now insisting he is indispensable. For instance, if Elon Mus\u2026",
-            "url": "https://www.theverge.com/ai-artificial-intelligence/1036776/nvidia-earnings-kress-jensen-huang-petition",
-            "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Nvidia_Jensen_huang_01.jpg?quality=90&strip=all&crop=0,10.732984293194,100,78.534031413613",
-            "publishedAt": "2026-11-18T18:34:15Z",
-            "content": "<ul><li></li><li></li><li></li></ul>\r\nWhat is Nvidia without AIs sugar daddy in charge?\r\nCollette Kress first earnings call gives us some clues.\r\nby\r\nElizabeth LopattoClose\r\nPosts from this author wi\u2026 [+12999 chars]"
-        }
-    ]
+  "updated": "2026-12-07 01:41:22 UTC",
+  "news": [
+    {
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "description": "[TECHCRUNCH] Anything is recommending that its app-building customers migrate to rival Replit.",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "date": "2026-12-06T21:42:49Z"
+    },
+    {
+      "title": "SNL lampoons the \u2018bipartisan whoopass\u2019 of Jensen Huang\u2019s Senate hearing",
+      "description": "[TECHCRUNCH] This was probably inevitable.",
+      "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+      "date": "2026-12-06T21:03:40Z"
+    },
+    {
+      "title": "Attorney General Todd Blanche doesn\u2019t think Nvidia committed any crimes",
+      "description": "[TECHCRUNCH] The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "date": "2026-12-06T20:29:22Z"
+    },
+    {
+      "title": "Pangram CEO says we should \u2018not pretend\u2019 its AI detector is \u2018infallible\u2019",
+      "description": "[TECHCRUNCH] Even Pangram CEO Max Spero thinks that it\u2019s a mistake to treat the startup\u2019s AI detection tool as \u201cinfallible.\u201d",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "date": "2026-12-06T16:32:36Z"
+    },
+    {
+      "title": "Anthropic's $81.3bn IPO highlights growing concentration of global AI investment",
+      "description": "[THE NATION] Anthropic's record $81.3 billion initial public offering (IPO) has highlighted the growing scale and concentration of global artificial intelligence investment, raising",
+      "url": "https://www.nation.com.pk/06-Dec-2026/anthropic-s-dollar-81-3bn-ipo-highlights-growing-concentration-global-ai-investment",
+      "date": "2026-12-06T13:41:22Z"
+    },
+    {
+      "title": "AI sets Nvidia stock price for Q1 2027",
+      "description": "[FINBOLD] An artificial intelligence (AI) model is projecting that Nvidia could recover in the first quarter of 2027 despite its recent losses.",
+      "url": "https://finbold.com/ai-sets-nvidia-stock-price-for-q1-2027/",
+      "date": "2026-12-06T13:31:41Z"
+    },
+    {
+      "title": "old song racks up 5M views on YouTube",
+      "description": "[THE BOSTON GLOBE] Given the transcendence of this setting and the music, some viewers wondered if it was all the work of artificial intelligence. Well, it most certainly was not.",
+      "url": "https://www.bostonglobe.com/2026/12/06/nation/american-choirs-rendition-of-500-year-old-song/",
+      "date": "2026-12-06T13:04:14Z"
+    },
+    {
+      "title": "Naga Chaitanya's Vrushakarma Director Defends AI-Generated Scenes, Says CGI Would Have Cost Rs 2-3 Crore More",
+      "description": "[NEWS18] Naga Chaitanya's Vrushakarma has sparked a debate over the use of artificial intelligence after several viewers criticised the supernatural thriller's visual effects. Addressing the backlash, director Karthik Varma Dandu confirmed that AI was used...",
+      "url": "https://www.news18.com/movies/telugu-cinema/naga-chaitanyas-vrushakarma-director-defends-ai-generated-scenes-says-cgi-would-have-cost-rs-2-3-crore-more-ws-klt-10455290.html",
+      "date": "2026-12-06T12:50:53Z"
+    },
+    {
+      "title": "What Henry Ford did to carmakers, AI could do to software companies: Snowflake CEO",
+      "description": "[MONEYCONTROL] Snowflake CEO Sridhar Ramaswamy expects AI governance, software consolidation and a shift away from headcount-based measures of organisational scale to reshape enterprises in 2027.",
+      "url": "https://www.moneycontrol.com/news/business/what-henry-ford-did-to-carmakers-ai-could-do-to-software-companies-snowflake-ceo-14097143.html",
+      "date": "2026-12-06T11:36:31Z"
+    },
+    {
+      "title": "'Cost-effective': Director defends AI use in 'Vrushakarma'",
+      "description": "[NEWSBYTES] Karthik Dandu reveals the use of AI in the film Vrushakarma, highlighting its cost-effectiveness and predicting a future dominated by artificial intelligence.",
+      "url": "https://www.newsbytesapp.com/news/entertainment/director-karthik-dandu-embraces-ai-in-vrushakarma/story",
+      "date": "2026-12-06T10:54:20Z"
+    },
+    {
+      "title": "'Rich Dad Poor Dad' author Robert Kiyosaki sells all cryptocurrency",
+      "description": "[NEWSBYTES] Robert Kiyosaki, author of _Rich Dad Poor Dad_, has sold all his cryptocurrency holdings, citing fears of artificial intelligence hacking as the reason for his decision.",
+      "url": "https://www.newsbytesapp.com/news/business/why-robert-kiyosaki-has-sold-all-his-cryptocurrency/story",
+      "date": "2026-12-06T10:43:15Z"
+    },
+    {
+      "title": "\"IAF fulfilled its role for Sudarshan Chakra\": Air Chief Marshal Ashutosh Dixit says India's defence capabilities ready to handle any scenario",
+      "description": "[ANI (ASIAN NEWS INTERNATIONAL)] Chief of Air Staff, Air Chief Marshal Ashutosh Dixit, on Sunday said the Indian Air Force (IAF) was fully prepared to deal with any situation, highlighting its focus on deterrence, long-range weaponry, indigenous air defence capabilities and...",
+      "url": "https://www.aninews.in/news/national/general-news/iaf-fulfilled-its-role-for-sudarshan-chakra-air-chief-marshal-ashutosh-dixit-says-indias-defence-capabilities-ready-to-handle-any-scenario20261206155358/",
+      "date": "2026-12-06T10:23:58Z"
+    },
+    {
+      "title": "As DepEd catches up with laptop distribution, teachers also seek AI training",
+      "description": "[RAPPLER] Now with new laptops, some public school teachers look to explore how artificial intelligence can complement their teaching",
+      "url": "https://www.rappler.com/philippines/deped-laptop-distribution-teachers-seek-artificial-intelligence-training/",
+      "date": "2026-12-06T10:10:29Z"
+    },
+    {
+      "title": "British spy lead warns of AI risks, disruption",
+      "description": "[ARKANSAS ONLINE] DOHA, Qatar -- Britain's spy chief warned Saturday of \"potentially catastrophic risks\" surrounding artificial intelligence and said the world should prepare for \"a period of broad, complex cyber disruption ahead.\"",
+      "url": "https://www.arkansasonline.com/news/2026/dec/06/british-spy-lead-warns-of-ai-risks-disruption/",
+      "date": "2026-12-06T10:00:00Z"
+    },
+    {
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities \u2018aren\u2019t an immediate threat\u2019",
+      "description": "[TECHCRUNCH] OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "date": "2026-12-05T20:22:40Z"
+    },
+    {
+      "title": "YouTube says it\u2019s cutting off \u2018fully AI\u2019 tracks from subscription payouts",
+      "description": "[TECHCRUNCH] YouTube stopped short of removing or fully demonetizing AI-generated music.",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "date": "2026-12-05T18:51:03Z"
+    },
+    {
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "description": "[HUGGINGFACE] No intel summary available.",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "date": "2026-12-04T15:30:06Z"
+    },
+    {
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "description": "[HUGGINGFACE] No intel summary available.",
+      "url": "https://huggingface.co/blog/qwen4",
+      "date": "2026-12-04T00:00:00Z"
+    },
+    {
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "description": "[HUGGINGFACE] No intel summary available.",
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "date": "2026-12-03T15:55:32Z"
+    },
+    {
+      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "description": "[HUGGINGFACE] No intel summary available.",
+      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "date": "2026-12-03T05:01:31Z"
+    },
+    {
+      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "description": "[HUGGINGFACE] No intel summary available.",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "date": "2026-12-02T15:06:47Z"
+    },
+    {
+      "title": "Voice Code Bench joins the Open ASR Leaderboard",
+      "description": "[HUGGINGFACE] No intel summary available.",
+      "url": "https://huggingface.co/blog/voice-code-bench",
+      "date": "2026-12-02T00:00:00Z"
+    }
+  ]
 }
