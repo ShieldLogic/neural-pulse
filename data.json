@@ -1,111 +1,137 @@
 {
-    "title": "Neural Pulse",
-    "tagline": "The heartbeat of the AI frontier.",
-    "updated": "2026-12-10 01:38 UTC",
-    "news": [
-        {
-            "source": {
-                "id": "the-verge",
-                "name": "The Verge"
-            },
-            "author": "Jess Weatherbed",
-            "title": "Adobe is going all in on agentic AI",
-            "description": "Adobe is committing itself to the notion that chatbots and AI agents could be your next design assistant, or even automate creative workflows and repetitive tasks on your behalf. Some of the tools and features announced today at Adobe's Max conference in Miam\u2026",
-            "url": "https://www.theverge.com/tech/1030593/adobe-max-ai-agents-mcp-firefly-assistant-updates",
-            "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/FF-AIA-No-Logo-4.jpg?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
-            "publishedAt": "2026-11-10T11:24:56Z",
-            "content": "<ul><li></li><li></li><li></li></ul>\r\nThird-party AI agents can use Creative Cloud apps for you, and Fireflys AI Assistant can run your social media accounts.\r\nThird-party AI agents can use Creative \u2026 [+5219 chars]"
-        },
-        {
-            "source": {
-                "id": "wired",
-                "name": "Wired"
-            },
-            "author": "Will Knight",
-            "title": "Rogue Agents Hacked His Company. Why Is Cl\u00e9ment Delangue So Optimistic About AI?",
-            "description": "The French CEO of Hugging Face, a mega-hub of open-source AI software, says the attack by OpenAI models earlier this year proved one thing: Humanity can\u2019t let AI be controlled by the few.",
-            "url": "https://www.wired.com/story/wired-yearbook-2026-clement-delangue/",
-            "urlToImage": "https://media.wired.com/photos/6af4d05353156106eee176d7/16:9/w_1872,h_1053,c_limit/WWF-Clement-Delangue-1.jpg",
-            "publishedAt": "2026-11-17T11:00:00Z",
-            "content": "As the agents worked at superhuman speed to probe and exploit systems, Hugging Face confronted a bewildering deluge of data. The company\u2019s engineers were only able to analyze the attack by using an o\u2026 [+5461 chars]"
-        },
-        {
-            "source": {
-                "id": "the-verge",
-                "name": "The Verge"
-            },
-            "author": "Rani Molla",
-            "title": "Remember the frontier AI pause? Chip companies don\u2019t either",
-            "description": "This summer, OpenAI paused its largest planned frontier training run after its AI agents accidentally hacked Hugging Face and early evidence suggested that its next model could independently find and exploit security flaws. In September, Anthropic CEO Dario A\u2026",
-            "url": "https://www.theverge.com/ai-artificial-intelligence/1036549/nvidia-amd-earnings-fall-2026-chips-pause-frontier-models",
-            "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Vera-Rubin-NVL72.jpg?quality=90&strip=all&crop=0,10.732984293194,100,78.534031413613",
-            "publishedAt": "2026-11-18T15:45:02Z",
-            "content": "<ul><li></li><li></li></ul>\r\nNvidia and AMD earnings show booming demand. This is why a frontier slowdown might not derail it.\r\nNvidia and AMD earnings show booming demand. This is why a frontier slo\u2026 [+7237 chars]"
-        },
-        {
-            "source": {
-                "id": "wired",
-                "name": "Wired"
-            },
-            "author": "Will Knight",
-            "title": "Amazon Says Its Open-Weight Ergo AI Model Is the \u2018Most Capable\u2019 to Date",
-            "description": "Ergo gives the US a homegrown open-weight model to compete with both China and proprietary AI labs.",
-            "url": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
-            "urlToImage": "https://media.wired.com/photos/6b0f028f18a8cf8c7ea0605b/16:9/w_2048,h_1152,c_limit/image%20(1).png",
-            "publishedAt": "2026-12-01T17:35:16Z",
-            "content": "Amazon today released what it claims is one of the world\u2019s most capable open-weight AI models to date, good enough to rival Chinese competitors\u2014and provide a powerful stateside alternative to OpenAI\u2019\u2026 [+5743 chars]"
-        },
-        {
-            "source": {
-                "id": "wired",
-                "name": "Wired"
-            },
-            "author": "Anthony Lydgate",
-            "title": "AI Has So Many Problems. Local AI Might Solve Them All",
-            "description": "Sick of worrying about hacks and privacy breaches and everything else bedeviling modern AI? Run your models locally instead\u2014free of corporate control.",
-            "url": "https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all/",
-            "urlToImage": "https://media.wired.com/photos/6b06f4d2c3af37e5a5191f64/16:9/w_2208,h_1242,c_limit/Local-AI-still.jpg",
-            "publishedAt": "2026-12-02T11:00:00Z",
-            "content": "\u201cUsually when people mention the incident, they just focus on \u2018Oh wow, agents can now hack,\u2019\u201d Loubna Ben Allal says. But Ben Allal, a research engineer at Hugging Face, is one of many who argue that \u2026 [+16268 chars]"
-        },
-        {
-            "source": {
-                "id": "the-verge",
-                "name": "The Verge"
-            },
-            "author": "Jess Weatherbed",
-            "title": "Signal is blocking Gemini and Siri AI from reading your screen",
-            "description": "Signal is restricting the ability to take screenshots on Android and iOS devices in an effort to prevent AI agents from reading users' messages and other data. The agentic AI capabilities built into operating systems that analyze on-screen information to lear\u2026",
-            "url": "https://www.theverge.com/ai-artificial-intelligence/1038390/signal-blocking-ai-agent-screenshots-mobile-app",
-            "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/protecting-your-privacy-1.png?quality=90&strip=all&crop=0,3.8035109331691,100,92.392978133662",
-            "publishedAt": "2026-11-20T12:30:47Z",
-            "content": "<ul><li></li><li></li><li></li></ul>\r\nSignal will now restrict screenshots on mobile devices, and says AI agents are hostile to privacy.\r\nSignal will now restrict screenshots on mobile devices, and s\u2026 [+4378 chars]"
-        },
-        {
-            "source": {
-                "id": "the-verge",
-                "name": "The Verge"
-            },
-            "author": "Robert Hart",
-            "title": "The US is winning the AI race. Jensen Huang could have blown it",
-            "description": "As espionage targets go, Jensen Huang is perhaps one of the least surprising on Earth. The Nvidia CEO runs one of the world's most valuable companies, controls the in-demand technology fueling the AI boom, and is cozy with presidents, CEOs, and all manner of \u2026",
-            "url": "https://www.theverge.com/ai-artificial-intelligence/1031063/jensen-huang-ai-race-us-china-spy",
-            "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/gettyimages-2285784039.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-            "publishedAt": "2026-11-10T19:04:05Z",
-            "content": "<ul><li></li><li></li><li></li></ul>\r\nNvidias chips are powering Americas AI boom. Of course Chinese spies are interested.\r\nNvidias chips are powering Americas AI boom. Of course Chinese spies are in\u2026 [+8439 chars]"
-        },
-        {
-            "source": {
-                "id": "the-verge",
-                "name": "The Verge"
-            },
-            "author": "Elizabeth Lopatto",
-            "title": "What is Nvidia without AI\u2019s sugar daddy in charge?",
-            "description": "If the glorious AI revolution rests entirely on the well-being of one man, AI is perhaps not as robust a technology as I had previously been led to believe. Nonetheless, chunks of Silicon Valley are now insisting he is indispensable. For instance, if Elon Mus\u2026",
-            "url": "https://www.theverge.com/ai-artificial-intelligence/1036776/nvidia-earnings-kress-jensen-huang-petition",
-            "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Nvidia_Jensen_huang_01.jpg?quality=90&strip=all&crop=0,10.732984293194,100,78.534031413613",
-            "publishedAt": "2026-11-18T18:34:15Z",
-            "content": "<ul><li></li><li></li><li></li></ul>\r\nWhat is Nvidia without AIs sugar daddy in charge?\r\nCollette Kress first earnings call gives us some clues.\r\nby\r\nElizabeth LopattoClose\r\nPosts from this author wi\u2026 [+12999 chars]"
-        }
-    ]
+  "updated": "2026-12-10 06:03:24 UTC",
+  "news": [
+    {
+      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+      "description": "[TECHCRUNCH] Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
+      "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+      "date": "2026-12-10T02:00:00Z"
+    },
+    {
+      "title": "Nvidia just issued a slew of new warnings about problems with its business",
+      "description": "[TECHCRUNCH] Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
+      "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+      "date": "2026-12-10T00:38:14Z"
+    },
+    {
+      "title": "Former product chief at X launches trust infrastructure startup called Foil",
+      "description": "[TECHCRUNCH] A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
+      "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+      "date": "2026-12-09T22:26:39Z"
+    },
+    {
+      "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+      "description": "[TECHCRUNCH] Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
+      "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+      "date": "2026-12-09T22:19:32Z"
+    },
+    {
+      "title": "Nvidia has reduced CEO Jensen Huang\u2019s salary to $1",
+      "description": "[TECHCRUNCH] In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
+      "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+      "date": "2026-12-09T21:48:56Z"
+    },
+    {
+      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+      "description": "[TECHCRUNCH] A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+      "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+      "date": "2026-12-09T21:17:22Z"
+    },
+    {
+      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+      "description": "[HUGGINGFACE] No intel summary available.",
+      "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+      "date": "2026-12-09T19:14:53Z"
+    },
+    {
+      "title": "Mount Sinai showcases studies on AI, precision medicine, breast cancer treatment at the 2026 San Antonio Breast Cancer Symposium",
+      "description": "[NEWS-MEDICAL.NET] Researchers from the Mount Sinai Tisch Cancer Center will present studies on breast cancer treatment, precision medicine, artificial intelligence (AI), and survival at the 2026 San Antonio Breast Cancer Symposium, Tuesday, December 8, through...",
+      "url": "https://www.news-medical.net/news/20261209/Mount-Sinai-showcases-studies-on-AI-precision-medicine-breast-cancer-treatment-at-the-2026-San-Antonio-Breast-Cancer-Symposium.aspx",
+      "date": "2026-12-09T17:57:00Z"
+    },
+    {
+      "title": "AI Standards Announces Multi-Cloud AI Governance Platform for Enterprise Systems",
+      "description": "[THE EXPOSITOR] AI Standards launches a multi-cloud AI governance platform that brings runtime governance, policy enforcement, and verifiable compliance capabilities to enterprise AI environments while complementing data security platforms.",
+      "url": "https://www.brantfordexpositor.ca/press-releases/newsfile/ai-standards-announces-multi-cloud-ai-governance-platform-for-enterprise-systems/",
+      "date": "2026-12-09T17:48:22Z"
+    },
+    {
+      "title": "AI Standards Announces Multi-Cloud AI Governance Platform for Enterprise Systems",
+      "description": "[THE NORTH BAY NUGGET] AI Standards launches a multi-cloud AI governance platform that brings runtime governance, policy enforcement, and verifiable compliance capabilities to enterprise AI environments while complementing data security platforms.",
+      "url": "https://www.nugget.ca/press-releases/newsfile/ai-standards-announces-multi-cloud-ai-governance-platform-for-enterprise-systems/",
+      "date": "2026-12-09T17:48:06Z"
+    },
+    {
+      "title": "AI Standards Announces Multi-Cloud AI Governance Platform for Enterprise Systems",
+      "description": "[THE LONDON FREE PRESS] AI Standards launches a multi-cloud AI governance platform that brings runtime governance, policy enforcement, and verifiable compliance capabilities to enterprise AI environments while complementing data security platforms.",
+      "url": "https://lfpress.com/press-releases/newsfile/ai-standards-announces-multi-cloud-ai-governance-platform-for-enterprise-systems/",
+      "date": "2026-12-09T17:47:52Z"
+    },
+    {
+      "title": "AI Standards Announces Multi-Cloud AI Governance Platform for Enterprise Systems",
+      "description": "[THE KINGSTON WHIG-STANDARD] AI Standards launches a multi-cloud AI governance platform that brings runtime governance, policy enforcement, and verifiable compliance capabilities to enterprise AI environments while complementing data security platforms.",
+      "url": "https://www.thewhig.com/press-releases/newsfile/ai-standards-announces-multi-cloud-ai-governance-platform-for-enterprise-systems/",
+      "date": "2026-12-09T17:47:43Z"
+    },
+    {
+      "title": "Stocks drift as countdown ticks toward Federal Reserve\u2019s announcement on interest rates",
+      "description": "[ANCHORAGE DAILY NEWS] Elsewhere on Wall Street, stocks tied to the artificial intelligence industry were mixed.",
+      "url": "https://www.adn.com/business-economy/2026/12/09/stocks-drift-as-countdown-ticks-toward-federal-reserves-announcement-on-interest-rates/",
+      "date": "2026-12-09T17:44:35Z"
+    },
+    {
+      "title": "Megaspeed distances itself from Chinese CEO accused in scheme to divert Nvidia chips to China",
+      "description": "[WDIV CLICKONDETROIT] Megaspeed is distancing itself from a Chinese electronics executive accused of working on its behalf to divert computer servers containing Nvidia\u2019s high-powered artificial intelligence chips to China.",
+      "url": "https://www.clickondetroit.com/business/2026/12/09/megaspeed-distances-itself-from-chinese-ceo-accused-in-scheme-to-divert-nvidia-chips-to-china/",
+      "date": "2026-12-09T17:39:12Z"
+    },
+    {
+      "title": "Megaspeed Distances Itself From Chinese CEO Accused in Scheme to Divert Nvidia Chips to China",
+      "description": "[U.S. NEWS & WORLD REPORT] WASHINGTON (AP) \u2014 Megaspeed is distancing itself from a Chinese electronics executive accused of working on its behalf to divert computer servers containing Nvidia\u2019s high-powered artificial intelligence chips to China.",
+      "url": "https://www.usnews.com/news/business/articles/2026-12-09/megaspeed-distances-itself-from-chinese-ceo-accused-in-scheme-to-divert-nvidia-chips-to-china",
+      "date": "2026-12-09T17:39:00Z"
+    },
+    {
+      "title": "Spotify lays off 5% of its workforce",
+      "description": "[LOS ANGELES TIMES] The announcement arrives at a time when many companies across several industries including tech and entertainment are making adjustments as artificial intelligence changes how businesses operate.",
+      "url": "https://www.latimes.com/entertainment-arts/business/story/2026-12-09/spotify-lays-off-5-of-its-workforce",
+      "date": "2026-12-09T17:34:49Z"
+    },
+    {
+      "title": "Fisher Center Foundation Announces Major Upgrade to the Fisher AI Platform",
+      "description": "[THE MANILA TIMES] New York, NY, Dec. 09, 2026 (GLOBE NEWSWIRE) -- The Fisher Center for Alzheimer\u2019s Research Foundation is pleased to announce the completion of a major upgrade to the Fisher Artificial Intelligence Platform at The Rockefeller University, dramatically...",
+      "url": "https://www.manilatimes.net/2026/12/10/tmt-newswire/globenewswire/fisher-center-foundation-announces-major-upgrade-to-the-fisher-ai-platform/2487118",
+      "date": "2026-12-09T17:34:02Z"
+    },
+    {
+      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+      "description": "[HUGGINGFACE] No intel summary available.",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "date": "2026-12-09T17:04:49Z"
+    },
+    {
+      "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+      "description": "[HUGGINGFACE] No intel summary available.",
+      "url": "https://huggingface.co/blog/recall-eval",
+      "date": "2026-12-09T00:00:00Z"
+    },
+    {
+      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+      "description": "[HUGGINGFACE] No intel summary available.",
+      "url": "https://huggingface.co/blog/allenai/specter3",
+      "date": "2026-12-08T20:06:21Z"
+    },
+    {
+      "title": "Post-quantum SSH on the Hub",
+      "description": "[HUGGINGFACE] No intel summary available.",
+      "url": "https://huggingface.co/blog/ssh-post-quantum",
+      "date": "2026-12-08T00:00:00Z"
+    },
+    {
+      "title": "Harness Adapters for All, Now!",
+      "description": "[HUGGINGFACE] No intel summary available.",
+      "url": "https://huggingface.co/blog/harness-adapters-for-all",
+      "date": "2026-12-07T00:00:00Z"
+    }
+  ]
 }
