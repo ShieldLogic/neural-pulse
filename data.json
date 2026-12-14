@@ -1,85 +1,137 @@
 {
-    "title": "Neural Pulse",
-    "tagline": "The heartbeat of the AI frontier.",
-    "updated": "2026-12-14 02:35 UTC",
-    "news": [
-        {
-            "source": {
-                "id": "wired",
-                "name": "Wired"
-            },
-            "author": "Will Knight",
-            "title": "Rogue Agents Hacked His Company. Why Is Cl\u00e9ment Delangue So Optimistic About AI?",
-            "description": "The French CEO of Hugging Face, a mega-hub of open-source AI software, says the attack by OpenAI models earlier this year proved one thing: Humanity can\u2019t let AI be controlled by the few.",
-            "url": "https://www.wired.com/story/wired-yearbook-2026-clement-delangue/",
-            "urlToImage": "https://media.wired.com/photos/6af4d05353156106eee176d7/16:9/w_1872,h_1053,c_limit/WWF-Clement-Delangue-1.jpg",
-            "publishedAt": "2026-11-17T11:00:00Z",
-            "content": "As the agents worked at superhuman speed to probe and exploit systems, Hugging Face confronted a bewildering deluge of data. The company\u2019s engineers were only able to analyze the attack by using an o\u2026 [+5461 chars]"
-        },
-        {
-            "source": {
-                "id": "the-verge",
-                "name": "The Verge"
-            },
-            "author": "Rani Molla",
-            "title": "Remember the frontier AI pause? Chip companies don\u2019t either",
-            "description": "This summer, OpenAI paused its largest planned frontier training run after its AI agents accidentally hacked Hugging Face and early evidence suggested that its next model could independently find and exploit security flaws. In September, Anthropic CEO Dario A\u2026",
-            "url": "https://www.theverge.com/ai-artificial-intelligence/1036549/nvidia-amd-earnings-fall-2026-chips-pause-frontier-models",
-            "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Vera-Rubin-NVL72.jpg?quality=90&strip=all&crop=0,10.732984293194,100,78.534031413613",
-            "publishedAt": "2026-11-18T15:45:02Z",
-            "content": "<ul><li></li><li></li></ul>\r\nNvidia and AMD earnings show booming demand. This is why a frontier slowdown might not derail it.\r\nNvidia and AMD earnings show booming demand. This is why a frontier slo\u2026 [+7237 chars]"
-        },
-        {
-            "source": {
-                "id": "wired",
-                "name": "Wired"
-            },
-            "author": "Will Knight",
-            "title": "Amazon Says Its Open-Weight Ergo AI Model Is the \u2018Most Capable\u2019 to Date",
-            "description": "Ergo gives the US a homegrown open-weight model to compete with both China and proprietary AI labs.",
-            "url": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
-            "urlToImage": "https://media.wired.com/photos/6b0f028f18a8cf8c7ea0605b/16:9/w_2048,h_1152,c_limit/image%20(1).png",
-            "publishedAt": "2026-12-01T17:35:16Z",
-            "content": "Amazon today released what it claims is one of the world\u2019s most capable open-weight AI models to date, good enough to rival Chinese competitors\u2014and provide a powerful stateside alternative to OpenAI\u2019\u2026 [+5743 chars]"
-        },
-        {
-            "source": {
-                "id": "wired",
-                "name": "Wired"
-            },
-            "author": "Anthony Lydgate",
-            "title": "AI Has So Many Problems. Local AI Might Solve Them All",
-            "description": "Sick of worrying about hacks and privacy breaches and everything else bedeviling modern AI? Run your models locally instead\u2014free of corporate control.",
-            "url": "https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all/",
-            "urlToImage": "https://media.wired.com/photos/6b06f4d2c3af37e5a5191f64/16:9/w_2208,h_1242,c_limit/Local-AI-still.jpg",
-            "publishedAt": "2026-12-02T11:00:00Z",
-            "content": "\u201cUsually when people mention the incident, they just focus on \u2018Oh wow, agents can now hack,\u2019\u201d Loubna Ben Allal says. But Ben Allal, a research engineer at Hugging Face, is one of many who argue that \u2026 [+16268 chars]"
-        },
-        {
-            "source": {
-                "id": "the-verge",
-                "name": "The Verge"
-            },
-            "author": "Jess Weatherbed",
-            "title": "Signal is blocking Gemini and Siri AI from reading your screen",
-            "description": "Signal is restricting the ability to take screenshots on Android and iOS devices in an effort to prevent AI agents from reading users' messages and other data. The agentic AI capabilities built into operating systems that analyze on-screen information to lear\u2026",
-            "url": "https://www.theverge.com/ai-artificial-intelligence/1038390/signal-blocking-ai-agent-screenshots-mobile-app",
-            "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/protecting-your-privacy-1.png?quality=90&strip=all&crop=0,3.8035109331691,100,92.392978133662",
-            "publishedAt": "2026-11-20T12:30:47Z",
-            "content": "<ul><li></li><li></li><li></li></ul>\r\nSignal will now restrict screenshots on mobile devices, and says AI agents are hostile to privacy.\r\nSignal will now restrict screenshots on mobile devices, and s\u2026 [+4378 chars]"
-        },
-        {
-            "source": {
-                "id": "the-verge",
-                "name": "The Verge"
-            },
-            "author": "Elizabeth Lopatto",
-            "title": "What is Nvidia without AI\u2019s sugar daddy in charge?",
-            "description": "If the glorious AI revolution rests entirely on the well-being of one man, AI is perhaps not as robust a technology as I had previously been led to believe. Nonetheless, chunks of Silicon Valley are now insisting he is indispensable. For instance, if Elon Mus\u2026",
-            "url": "https://www.theverge.com/ai-artificial-intelligence/1036776/nvidia-earnings-kress-jensen-huang-petition",
-            "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Nvidia_Jensen_huang_01.jpg?quality=90&strip=all&crop=0,10.732984293194,100,78.534031413613",
-            "publishedAt": "2026-11-18T18:34:15Z",
-            "content": "<ul><li></li><li></li><li></li></ul>\r\nWhat is Nvidia without AIs sugar daddy in charge?\r\nCollette Kress first earnings call gives us some clues.\r\nby\r\nElizabeth LopattoClose\r\nPosts from this author wi\u2026 [+12999 chars]"
-        }
-    ]
+  "updated": "2026-12-14 06:01:05 UTC",
+  "news": [
+    {
+      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "description": "[TECHCRUNCH] Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+      "date": "2026-12-13T21:51:05Z"
+    },
+    {
+      "title": "Claude users\u2019 biggest request is AI safety",
+      "description": "[TECHCRUNCH] Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "date": "2026-12-13T19:33:17Z"
+    },
+    {
+      "title": "Nuclear power vital for AI and data centres, says General Atomics Chief Vivek Lall",
+      "description": "[LOKMAT TIMES] Nuclear power vital for AI and data centres, says General Atomics Chief Vivek Lall - Miami: Nuclear power will be essential to meet the growing electricity requirements of artificial intelligence (AI) and data centres, ... Get Latest News on...",
+      "url": "https://www.lokmattimes.com/international/nuclear-power-vital-for-ai-and-data-centres-says-general-atomics-chief-vivek-lall-a001-w02/",
+      "date": "2026-12-13T17:53:46Z"
+    },
+    {
+      "title": "India has right to AI autonomy, says Vinay Mohan Kwatra",
+      "description": "[LOKMAT TIMES] India has right to AI autonomy, says Vinay Mohan Kwatra - Miami, Dec 13: India has the right to maintain strategic autonomy across the different layers of artificial intelligence (AI), ... Get Latest News on International only on lokmattimes.com",
+      "url": "https://www.lokmattimes.com/international/india-has-right-to-ai-autonomy-says-vinay-mohan-kwatra-a001-w02/",
+      "date": "2026-12-13T17:31:10Z"
+    },
+    {
+      "title": "Delhi LG Sandhu hosts Maryland Lt Governor Aruna Miller; explores partnerships in healthcare, AI",
+      "description": "[THE TRIBUNE] Delhi Lieutenant Governor Taranjit Singh Sandhu on Sunday hosted Maryland Lieutenant Governor Aruna Miller and a high-powered official and business delegation at Lok Niwas, with discussions focusing on exploring institutional partnerships in...",
+      "url": "https://www.tribuneindia.com/news/world/delhi-lg-sandhu-hosts-maryland-lt-governor-aruna-miller-explores-partnerships-in-healthcare-ai/",
+      "date": "2026-12-13T16:42:13Z"
+    },
+    {
+      "title": "Alice Huang ran Megaspeed-linked Chinese firm for months",
+      "description": "[THE MANILA TIMES] BEIJING \u2014 Alice Huang, the Chinese businesswoman at the center of the sprawling Nvidia scandal, left her executive job at cloud-computing firm Megaspeed in August of 2025 \u2014 shortly after US investigators interviewed her about allegations of...",
+      "url": "https://www.manilatimes.net/2026/12/14/business/foreign-business/alice-huang-ran-megaspeed-linked-chinese-firm-for-months/2489158",
+      "date": "2026-12-13T16:02:00Z"
+    },
+    {
+      "title": "When AI drinks the water: Lessons from \u2018oblivion\u2019",
+      "description": "[THE MANILA TIMES] IN the movie \u201cOblivion,\u201d Tom Cruise\u2019s character patrols a ruined Earth where machines drain the oceans to feed artificial intelligence (AI).",
+      "url": "https://www.manilatimes.net/2026/12/14/opinion/columns/when-ai-drinks-the-water-lessons-from-oblivion/2489189",
+      "date": "2026-12-13T16:01:00Z"
+    },
+    {
+      "title": "There\u2019s more to the AI viking slop that\u2019s circulating the internet",
+      "description": "[TECHCRUNCH] These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+      "date": "2026-12-13T16:00:00Z"
+    },
+    {
+      "title": "Media advisory - Government of Canada advances AI literacy for Canadians",
+      "description": "[THE EXPOSITOR] TORONTO, Dec. 13, 2026 /CNW/ -- The Honourable Evan Solomon, Minister of Artificial Intelligence and Digital Innovation and Minister responsible for the",
+      "url": "https://www.brantfordexpositor.ca/press-releases/pr-newswire/media-advisory-government-of-canada-advances-ai-literacy-for-canadians/",
+      "date": "2026-12-13T15:33:55Z"
+    },
+    {
+      "title": "Media advisory - Government of Canada advances AI literacy for Canadians",
+      "description": "[THE NORTH BAY NUGGET] TORONTO, Dec. 13, 2026 /CNW/ -- The Honourable Evan Solomon, Minister of Artificial Intelligence and Digital Innovation and Minister responsible for the",
+      "url": "https://www.nugget.ca/press-releases/pr-newswire/media-advisory-government-of-canada-advances-ai-literacy-for-canadians/",
+      "date": "2026-12-13T15:33:44Z"
+    },
+    {
+      "title": "Media advisory - Government of Canada advances AI literacy for Canadians",
+      "description": "[THE LONDON FREE PRESS] TORONTO, Dec. 13, 2026 /CNW/ -- The Honourable Evan Solomon, Minister of Artificial Intelligence and Digital Innovation and Minister responsible for the",
+      "url": "https://lfpress.com/press-releases/pr-newswire/media-advisory-government-of-canada-advances-ai-literacy-for-canadians/",
+      "date": "2026-12-13T15:33:32Z"
+    },
+    {
+      "title": "Media advisory - Government of Canada advances AI literacy for Canadians",
+      "description": "[THE KINGSTON WHIG-STANDARD] TORONTO, Dec. 13, 2026 /CNW/ -- The Honourable Evan Solomon, Minister of Artificial Intelligence and Digital Innovation and Minister responsible for the",
+      "url": "https://www.thewhig.com/press-releases/pr-newswire/media-advisory-government-of-canada-advances-ai-literacy-for-canadians/",
+      "date": "2026-12-13T15:33:26Z"
+    },
+    {
+      "title": "Media advisory - Government of Canada advances AI literacy for Canadians",
+      "description": "[FINANCIAL POST] TORONTO, Dec. 13, 2026 /CNW/ -- The Honourable Evan Solomon, Minister of Artificial Intelligence and Digital Innovation and Minister responsible for the",
+      "url": "https://financialpost.com/press-releases/pr-newswire/media-advisory-government-of-canada-advances-ai-literacy-for-canadians/",
+      "date": "2026-12-13T15:33:04Z"
+    },
+    {
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "description": "[TECHCRUNCH] Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "date": "2026-12-13T15:00:00Z"
+    },
+    {
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "description": "[TECHCRUNCH] The news is ostensibly unrelated to accusations about Mercor's business in China.",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "date": "2026-12-12T20:50:56Z"
+    },
+    {
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "description": "[TECHCRUNCH] Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "date": "2026-12-12T18:00:00Z"
+    },
+    {
+      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "description": "[HUGGINGFACE] No intel summary available.",
+      "url": "https://huggingface.co/blog/training-swarms-part-2",
+      "date": "2026-12-11T00:00:00Z"
+    },
+    {
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "description": "[HUGGINGFACE] No intel summary available.",
+      "url": "https://huggingface.co/blog/hf-s3ream",
+      "date": "2026-12-11T00:00:00Z"
+    },
+    {
+      "title": "The Open Data Behind Nemotron Models",
+      "description": "[HUGGINGFACE] No intel summary available.",
+      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "date": "2026-12-10T19:15:09Z"
+    },
+    {
+      "title": "Training the next Olmo with Google Cloud TPUs",
+      "description": "[HUGGINGFACE] No intel summary available.",
+      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "date": "2026-12-10T15:05:52Z"
+    },
+    {
+      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "description": "[HUGGINGFACE] No intel summary available.",
+      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "date": "2026-12-10T09:18:08Z"
+    },
+    {
+      "title": "Phonon TTS now speaks 15 languages",
+      "description": "[HUGGINGFACE] No intel summary available.",
+      "url": "https://huggingface.co/blog/phonon-15-languages",
+      "date": "2026-12-10T00:00:00Z"
+    }
+  ]
 }
