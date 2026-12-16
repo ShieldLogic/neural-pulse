@@ -1,85 +1,137 @@
 {
-    "title": "Neural Pulse",
-    "tagline": "The heartbeat of the AI frontier.",
-    "updated": "2026-12-16 20:23 UTC",
-    "news": [
-        {
-            "source": {
-                "id": "wired",
-                "name": "Wired"
-            },
-            "author": "Will Knight",
-            "title": "Rogue Agents Hacked His Company. Why Is Cl\u00e9ment Delangue So Optimistic About AI?",
-            "description": "The French CEO of Hugging Face, a mega-hub of open-source AI software, says the attack by OpenAI models earlier this year proved one thing: Humanity can\u2019t let AI be controlled by the few.",
-            "url": "https://www.wired.com/story/wired-yearbook-2026-clement-delangue/",
-            "urlToImage": "https://media.wired.com/photos/6af4d05353156106eee176d7/16:9/w_1872,h_1053,c_limit/WWF-Clement-Delangue-1.jpg",
-            "publishedAt": "2026-11-17T11:00:00Z",
-            "content": "As the agents worked at superhuman speed to probe and exploit systems, Hugging Face confronted a bewildering deluge of data. The company\u2019s engineers were only able to analyze the attack by using an o\u2026 [+5461 chars]"
-        },
-        {
-            "source": {
-                "id": "the-verge",
-                "name": "The Verge"
-            },
-            "author": "Rani Molla",
-            "title": "Remember the frontier AI pause? Chip companies don\u2019t either",
-            "description": "This summer, OpenAI paused its largest planned frontier training run after its AI agents accidentally hacked Hugging Face and early evidence suggested that its next model could independently find and exploit security flaws. In September, Anthropic CEO Dario A\u2026",
-            "url": "https://www.theverge.com/ai-artificial-intelligence/1036549/nvidia-amd-earnings-fall-2026-chips-pause-frontier-models",
-            "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Vera-Rubin-NVL72.jpg?quality=90&strip=all&crop=0,10.732984293194,100,78.534031413613",
-            "publishedAt": "2026-11-18T15:45:02Z",
-            "content": "<ul><li></li><li></li></ul>\r\nNvidia and AMD earnings show booming demand. This is why a frontier slowdown might not derail it.\r\nNvidia and AMD earnings show booming demand. This is why a frontier slo\u2026 [+7237 chars]"
-        },
-        {
-            "source": {
-                "id": "wired",
-                "name": "Wired"
-            },
-            "author": "Will Knight",
-            "title": "Amazon Says Its Open-Weight Ergo AI Model Is the \u2018Most Capable\u2019 to Date",
-            "description": "Ergo gives the US a homegrown open-weight model to compete with both China and proprietary AI labs.",
-            "url": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
-            "urlToImage": "https://media.wired.com/photos/6b0f028f18a8cf8c7ea0605b/16:9/w_2048,h_1152,c_limit/image%20(1).png",
-            "publishedAt": "2026-12-01T17:35:16Z",
-            "content": "Amazon today released what it claims is one of the world\u2019s most capable open-weight AI models to date, good enough to rival Chinese competitors\u2014and provide a powerful stateside alternative to OpenAI\u2019\u2026 [+5743 chars]"
-        },
-        {
-            "source": {
-                "id": "wired",
-                "name": "Wired"
-            },
-            "author": "Anthony Lydgate",
-            "title": "AI Has So Many Problems. Local AI Might Solve Them All",
-            "description": "Sick of worrying about hacks and privacy breaches and everything else bedeviling modern AI? Run your models locally instead\u2014free of corporate control.",
-            "url": "https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all/",
-            "urlToImage": "https://media.wired.com/photos/6b06f4d2c3af37e5a5191f64/16:9/w_2208,h_1242,c_limit/Local-AI-still.jpg",
-            "publishedAt": "2026-12-02T11:00:00Z",
-            "content": "\u201cUsually when people mention the incident, they just focus on \u2018Oh wow, agents can now hack,\u2019\u201d Loubna Ben Allal says. But Ben Allal, a research engineer at Hugging Face, is one of many who argue that \u2026 [+16268 chars]"
-        },
-        {
-            "source": {
-                "id": "the-verge",
-                "name": "The Verge"
-            },
-            "author": "Jess Weatherbed",
-            "title": "Signal is blocking Gemini and Siri AI from reading your screen",
-            "description": "Signal is restricting the ability to take screenshots on Android and iOS devices in an effort to prevent AI agents from reading users' messages and other data. The agentic AI capabilities built into operating systems that analyze on-screen information to lear\u2026",
-            "url": "https://www.theverge.com/ai-artificial-intelligence/1038390/signal-blocking-ai-agent-screenshots-mobile-app",
-            "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/protecting-your-privacy-1.png?quality=90&strip=all&crop=0,3.8035109331691,100,92.392978133662",
-            "publishedAt": "2026-11-20T12:30:47Z",
-            "content": "<ul><li></li><li></li><li></li></ul>\r\nSignal will now restrict screenshots on mobile devices, and says AI agents are hostile to privacy.\r\nSignal will now restrict screenshots on mobile devices, and s\u2026 [+4378 chars]"
-        },
-        {
-            "source": {
-                "id": "the-verge",
-                "name": "The Verge"
-            },
-            "author": "Elizabeth Lopatto",
-            "title": "What is Nvidia without AI\u2019s sugar daddy in charge?",
-            "description": "If the glorious AI revolution rests entirely on the well-being of one man, AI is perhaps not as robust a technology as I had previously been led to believe. Nonetheless, chunks of Silicon Valley are now insisting he is indispensable. For instance, if Elon Mus\u2026",
-            "url": "https://www.theverge.com/ai-artificial-intelligence/1036776/nvidia-earnings-kress-jensen-huang-petition",
-            "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Nvidia_Jensen_huang_01.jpg?quality=90&strip=all&crop=0,10.732984293194,100,78.534031413613",
-            "publishedAt": "2026-11-18T18:34:15Z",
-            "content": "<ul><li></li><li></li><li></li></ul>\r\nWhat is Nvidia without AIs sugar daddy in charge?\r\nCollette Kress first earnings call gives us some clues.\r\nby\r\nElizabeth LopattoClose\r\nPosts from this author wi\u2026 [+12999 chars]"
-        }
-    ]
+  "updated": "2026-12-16 22:00:24 UTC",
+  "news": [
+    {
+      "title": "State AGs say they don\u2019t need new laws to rein in frontier AI",
+      "description": "[TECHCRUNCH] Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+      "date": "2026-12-16T20:48:54Z"
+    },
+    {
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "description": "[TECHCRUNCH] Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+      "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "date": "2026-12-16T20:40:00Z"
+    },
+    {
+      "title": "Muse arrives on Meta AI glasses in the US",
+      "description": "[TECHCRUNCH] The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
+      "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+      "date": "2026-12-16T20:38:07Z"
+    },
+    {
+      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+      "description": "[TECHCRUNCH] Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
+      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+      "date": "2026-12-16T19:13:34Z"
+    },
+    {
+      "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+      "description": "[TECHCRUNCH] The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
+      "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+      "date": "2026-12-16T18:00:00Z"
+    },
+    {
+      "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+      "description": "[TECHCRUNCH] Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
+      "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+      "date": "2026-12-16T17:39:53Z"
+    },
+    {
+      "title": "Hugging Face Memo Series",
+      "description": "[HUGGINGFACE] No intel summary available.",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "date": "2026-12-16T12:20:44Z"
+    },
+    {
+      "title": "Bank profits could go down by 10% thanks to AI",
+      "description": "[NEWSBYTES] Artificial intelligence could enhance banking efficiency, but McKinsey reports that increased competition may reduce profit pools by 9\u201310% as cost savings are passed to customers.",
+      "url": "https://www.newsbytesapp.com/news/business/ai-could-reduce-banking-profit-pools-by-9-10-mckinsey/story",
+      "date": "2026-12-16T09:59:33Z"
+    },
+    {
+      "title": "Andy Burnham tells GB News 'dangerous' AI cyberattack could stop bank savers from getting cash out",
+      "description": "[GB NEWS] Andy Burnham tells GB News 'dangerous' AI cyberattack could stop bank savers from getting cash out . Senior figures working in artificial intelligence have told Andy Burnham the United Kingdom is \"potentially months, possibly weeks, away from quite...",
+      "url": "https://www.gbnews.com/politics/andy-burnham-tells-gb-news-dangerous-ai-cyberattack-could-stop-bank-savers-from-getting-cash-out",
+      "date": "2026-12-16T09:43:24Z"
+    },
+    {
+      "title": "AI to reshape banking competition, weaken customer loyalty over next five years: Bain",
+      "description": "[THE TRIBUNE] Artificial intelligence (AI) could reshape banking economics over the next five years by making it easier for customers to compare financial products and switch providers, putting pressure on traditional sources of banks' profits and competitive...",
+      "url": "https://www.tribuneindia.com/news/business/ai-to-reshape-banking-competition-weaken-customer-loyalty-over-next-five-years-bain/",
+      "date": "2026-12-16T09:42:48Z"
+    },
+    {
+      "title": "ISB and NBER Host Global Researchers to Discuss the Impact of AI and Digitization on Financial Markets",
+      "description": "[THE TRIBUNE] Hyderabad (Telangana) [India], December 16: The Indian School of Business (ISB), in collaboration with the National Bureau of Economic Research (NBER), hosted an international research conference on \u2018Artificial Intelligence, Digitization, and...",
+      "url": "https://www.tribuneindia.com/news/business/isb-and-nber-host-global-researchers-to-discuss-the-impact-of-ai-and-digitization-on-financial-markets/",
+      "date": "2026-12-16T09:42:38Z"
+    },
+    {
+      "title": "ISB and NBER Host Global Researchers to Discuss the Impact of AI and Digitization on Financial Markets",
+      "description": "[DEVDISCOURSE] The Indian School of Business (ISB), in collaboration with the National Bureau of Economic Research (NBER), hosted an international research conference on \u2018Artificial Intelligence, Digitization, and Financial Markets\u2019 from December 13 to 15, 2026,...",
+      "url": "https://www.devdiscourse.com/article/business/4021992-isb-and-nber-host-global-researchers-to-discuss-the-impact-of-ai-and-digitization-on-financial-markets",
+      "date": "2026-12-16T09:40:54Z"
+    },
+    {
+      "title": "Meta launches personal AI agent Muse in India with WhatsApp integration",
+      "description": "[LOKMAT TIMES] Meta launches personal AI agent Muse in India with WhatsApp integration - Meta has officially launched its personal artificial intelligence agent, Muse, in India, offering users a versatile tool to plan ... Get Latest News on Business only on...",
+      "url": "https://www.lokmattimes.com/business/meta-launches-personal-ai-agent-muse-in-india-with-whatsapp-integration-a001-w01/",
+      "date": "2026-12-16T09:32:25Z"
+    },
+    {
+      "title": "AI to reshape banking competition, weaken customer loyalty over next five years: Bain",
+      "description": "[DEVDISCOURSE] Artificial intelligence (AI) could reshape banking economics over the next five years by making it easier for customers to compare financial products and switch providers, putting pressure on traditional sources of banks' profits and competitive...",
+      "url": "https://www.devdiscourse.com/article/business/4021983-ai-to-reshape-banking-competition-weaken-customer-loyalty-over-next-five-years-bain",
+      "date": "2026-12-16T09:30:59Z"
+    },
+    {
+      "title": "AI is lowering barriers of entry for cybercriminals-the world must do something before it's too late",
+      "description": "[LIVEMINT] Bad actors are using accessible artificial intelligence tools to exploit cyber weaknesses that are easy to detect. Waiting to act until after a major crisis could have far-reaching consequences among an increasingly AI-wary public that\u2019s still...",
+      "url": "https://www.livemint.com/opinion/online-views/ai-is-lowering-barriers-of-entry-for-cybercriminals-the-world-must-do-something-before-its-too-late-11797326105358.html",
+      "date": "2026-12-16T09:30:51Z"
+    },
+    {
+      "title": "Tech Mahindra to Deploy Gemini AI Across 50,000 Employees, Eyes 40-60% Job Cuts in Business Process Unit",
+      "description": "[TIMES NOW] The partnership highlights a shift in India\u2019s IT sector towards agentic AI for automating complex processes. Tech Mahindra's strategy includes establishing experience centers to develop industry-specific AI solutions., Companies, Times Now",
+      "url": "https://www.timesnownews.com/business-economy/companies/tech-mahindra-to-deploy-gemini-ai-across-50000-employees-eyes-40-60-job-cuts-in-business-process-unit-article-156682774",
+      "date": "2026-12-16T09:27:34Z"
+    },
+    {
+      "title": "Artificial intelligence to reshape banking competition and weaken customer loyalty over next five years: Bain report",
+      "description": "[LOKMAT TIMES] Artificial intelligence to reshape banking competition and weaken customer loyalty over next five years: Bain report - Artificial intelligence could reshape banking economics over the next five years by making it easier for customers to compare ......",
+      "url": "https://www.lokmattimes.com/business/artificial-intelligence-to-reshape-banking-competition-and-weaken-customer-loyalty-over-next-five-years-bain-report-a001-w01/",
+      "date": "2026-12-16T09:26:42Z"
+    },
+    {
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "description": "[HUGGINGFACE] No intel summary available.",
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "date": "2026-12-16T00:00:00Z"
+    },
+    {
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "description": "[HUGGINGFACE] No intel summary available.",
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "date": "2026-12-15T18:00:53Z"
+    },
+    {
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "description": "[HUGGINGFACE] No intel summary available.",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "date": "2026-12-15T15:47:52Z"
+    },
+    {
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "description": "[HUGGINGFACE] No intel summary available.",
+      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "date": "2026-12-15T15:13:08Z"
+    },
+    {
+      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "description": "[HUGGINGFACE] No intel summary available.",
+      "url": "https://huggingface.co/blog/diffusersjs",
+      "date": "2026-12-15T00:00:00Z"
+    }
+  ]
 }
