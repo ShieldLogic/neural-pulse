@@ -1,59 +1,137 @@
 {
-    "title": "Neural Pulse",
-    "tagline": "The heartbeat of the AI frontier.",
-    "updated": "2026-12-21 20:22 UTC",
-    "news": [
-        {
-            "source": {
-                "id": "wired",
-                "name": "Wired"
-            },
-            "author": "Will Knight",
-            "title": "Amazon Says Its Open-Weight Ergo AI Model Is the \u2018Most Capable\u2019 to Date",
-            "description": "Ergo gives the US a homegrown open-weight model to compete with both China and proprietary AI labs.",
-            "url": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
-            "urlToImage": "https://media.wired.com/photos/6b0f028f18a8cf8c7ea0605b/16:9/w_2048,h_1152,c_limit/image%20(1).png",
-            "publishedAt": "2026-12-01T17:35:16Z",
-            "content": "Amazon today released what it claims is one of the world\u2019s most capable open-weight AI models to date, good enough to rival Chinese competitors\u2014and provide a powerful stateside alternative to OpenAI\u2019\u2026 [+5743 chars]"
-        },
-        {
-            "source": {
-                "id": "the-verge",
-                "name": "The Verge"
-            },
-            "author": "Hayden Field",
-            "title": "OpenAI thinks AI agents need to get simpler",
-            "description": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becomin\u2026",
-            "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
-            "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&strip=all&crop=0,10.732984293194,100,78.534031413613",
-            "publishedAt": "2026-12-16T16:34:02Z",
-            "content": "<ul><li></li><li></li><li></li></ul>\r\nThe company wants to expand agents reach in 2027, even as safety threats loom.\r\nThe company wants to expand agents reach in 2027, even as safety threats loom.\r\nb\u2026 [+6665 chars]"
-        },
-        {
-            "source": {
-                "id": "wired",
-                "name": "Wired"
-            },
-            "author": "Anthony Lydgate",
-            "title": "AI Has So Many Problems. Local AI Might Solve Them All",
-            "description": "Sick of worrying about hacks and privacy breaches and everything else bedeviling modern AI? Run your models locally instead\u2014free of corporate control.",
-            "url": "https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all/",
-            "urlToImage": "https://media.wired.com/photos/6b06f4d2c3af37e5a5191f64/16:9/w_2208,h_1242,c_limit/Local-AI-still.jpg",
-            "publishedAt": "2026-12-02T11:00:00Z",
-            "content": "\u201cUsually when people mention the incident, they just focus on \u2018Oh wow, agents can now hack,\u2019\u201d Loubna Ben Allal says. But Ben Allal, a research engineer at Hugging Face, is one of many who argue that \u2026 [+16268 chars]"
-        },
-        {
-            "source": {
-                "id": "the-verge",
-                "name": "The Verge"
-            },
-            "author": "Robert Hart",
-            "title": "States sue AI giants to halt \u2018ultrahazardous\u2019 AI development",
-            "description": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. The lawsuit, first re\u2026",
-            "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
-            "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STK470_AI_LAW_CVIRGINIA_C.jpg?quality=90&strip=all&crop=0,10.732984293194,100,78.534031413613",
-            "publishedAt": "2026-12-16T13:13:06Z",
-            "content": "<ul><li></li><li></li><li></li></ul>\r\nFour states argue AI giants including OpenAI, Anthropic, Google, Meta, and SpaceX are endangering the public by building systems they cant reliably control.\r\nFou\u2026 [+4297 chars]"
-        }
-    ]
+  "updated": "2026-12-21 20:44:30 UTC",
+  "news": [
+    {
+      "title": "Google blames \u2018editorial lapse\u2019 for deleted blog post on AI search and traffic declines",
+      "description": "[TECHCRUNCH] The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+      "date": "2026-12-21T20:14:47Z"
+    },
+    {
+      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "description": "[TECHCRUNCH] Pricing will remain the same for both models.",
+      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+      "date": "2026-12-21T19:30:00Z"
+    },
+    {
+      "title": "Another AI employee leaves Google over frontier pacing concerns",
+      "description": "[TECHCRUNCH] Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI\u2019s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
+      "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+      "date": "2026-12-21T18:13:37Z"
+    },
+    {
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "description": "[HUGGINGFACE] No intel summary available.",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "date": "2026-12-21T18:12:39Z"
+    },
+    {
+      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+      "description": "[TECHCRUNCH] OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
+      "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+      "date": "2026-12-21T18:05:35Z"
+    },
+    {
+      "title": "Proton takes on Google Translate with a privacy-focused translation service",
+      "description": "[TECHCRUNCH] The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
+      "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+      "date": "2026-12-21T17:42:29Z"
+    },
+    {
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "description": "[HUGGINGFACE] No intel summary available.",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "date": "2026-12-21T17:08:49Z"
+    },
+    {
+      "title": "Earendil releases Pi Roam, an open source agentic operating system",
+      "description": "[TECHCRUNCH] Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+      "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+      "date": "2026-12-21T17:00:00Z"
+    },
+    {
+      "title": "Stock Pickers' Market To Continue In 2027; Ambit's Dhiraj Agarwal Explains Cautious Stance",
+      "description": "[NDTV PROFIT] Dhiraj Agarwal attributed the prolonged consolidation to rising global uncertainty stemming from geopolitical conflicts, economic challenges and developments in artificial intelligence (AI).",
+      "url": "https://www.ndtvprofit.com/markets/stock-pickers-market-to-continue-in-2027-ambits-dhiraj-agarwal-explains-cautious-stance-12493427",
+      "date": "2026-12-21T08:37:05Z"
+    },
+    {
+      "title": "10 things AI learned to do in 2026 that seemed impossible a few years ago",
+      "description": "[TIMES OF INDIA] Artificial intelligence spent much of its recent history learning to write, answer questions, generate images and summarise information.",
+      "url": "https://timesofindia.indiatimes.com/technology/aiq/10-things-ai-learned-to-do-in-2026-that-seemed-impossible-a-few-years-ago/articleshow/136915192.cms",
+      "date": "2026-12-21T08:32:00Z"
+    },
+    {
+      "title": "AI adoption underutilised in private equity, productivity gains not converting into revenue growth: Report",
+      "description": "[DEVDISCOURSE] Artificial intelligence (AI) adoption is increasing across private equity-backed companies, but businesses are struggling to translate productivity improvements into sustained revenue growth and better exit opportunities, according to a report by...",
+      "url": "https://www.devdiscourse.com/article/business/4023901-ai-adoption-underutilised-in-private-equity-productivity-gains-not-converting-into-revenue-growth-report",
+      "date": "2026-12-21T08:23:15Z"
+    },
+    {
+      "title": "AI adoption underutilised in private equity, productivity gains not converting into revenue growth: Report",
+      "description": "[THE TRIBUNE] Artificial intelligence (AI) adoption is increasing across private equity-backed companies, but businesses are struggling to translate productivity improvements into sustained revenue growth and better exit opportunities, according to a report by...",
+      "url": "https://www.tribuneindia.com/news/business/ai-adoption-underutilised-in-private-equity-productivity-gains-not-converting-into-revenue-growth-report/",
+      "date": "2026-12-21T08:22:36Z"
+    },
+    {
+      "title": "IndiGo Ventures invests in enterprise agentic AI firm NuPlay AI",
+      "description": "[DAILY EXCELSIOR] MUMBAI, Dec 21: Domestic carrier IndoGo's corporate venture capital arm IndiGo Ventures on Monday said it has made a strategic investment in the enterprise agentic AI company NuPlay AI, as an extension of the latter's Series A funding round...",
+      "url": "https://www.dailyexcelsior.com/indigo-ventures-invests-in-enterprise-agentic-ai-firm-nuplay-ai/",
+      "date": "2026-12-21T08:21:13Z"
+    },
+    {
+      "title": "AI adoption underutilised in private equity, productivity gains not converting into revenue growth: Report",
+      "description": "[LOKMAT TIMES] AI adoption underutilised in private equity, productivity gains not converting into revenue growth: Report - Artificial intelligence adoption is increasing across private equity-backed companies, but businesses are struggling to translate...",
+      "url": "https://www.lokmattimes.com/business/ai-adoption-underutilised-in-private-equity-productivity-gains-not-converting-into-revenue-growth-report-a001-w01/",
+      "date": "2026-12-21T08:18:17Z"
+    },
+    {
+      "title": "DIB Taps Microsoft and HCLTech for Agentic AI Push",
+      "description": "[ANALYTICS INDIA MAGAZINE] The collaboration assigns business use-case identification to DIB, technology provision to Microsoft and AI experimentation to HCLTech.",
+      "url": "https://analyticsindiamag.com/ai-news/dib-taps-microsoft-and-hcltech-for-agentic-ai-push",
+      "date": "2026-12-21T08:16:32Z"
+    },
+    {
+      "title": "Man makes his own RailOne app to travel first class on Mumbai local trains for free; one wrong colour ends his 5",
+      "description": "[THE ECONOMIC TIMES] Fake RailOne app lands Mumbai techie in police net. A 23-year-old allegedly used artificial intelligence to build a copy of the railway ticketing app and travel on bogus tickets. A ticket checker at Andheri station grew suspicious when the screen...",
+      "url": "https://economictimes.indiatimes.com/industry/transportation/railways/man-travels-first-class-on-mumbai-local-train-using-tickets-from-self-made-railone-app-5-months-of-free-rides-end-after-andheri-tte-spots-one-wrong-colour-65-fake-train-tickets-found-on-his-phone/articleshow/136914437.cms",
+      "date": "2026-12-21T08:11:48Z"
+    },
+    {
+      "title": "IndiGo Ventures invests in enterprise agentic AI firm NuPlay AI",
+      "description": "[THE HINDU BUSINESS LINE] IndiGo Ventures invests in NuPlay AI to expand AI-powered hiring, onboarding, and frontline workforce solutions across operations and customer service.",
+      "url": "https://www.thehindubusinessline.com/companies/indigo-ventures-invests-in-enterprise-agentic-ai-firm-nuplay-ai/article71840376.ece",
+      "date": "2026-12-21T07:54:11Z"
+    },
+    {
+      "title": "Quantum computing, agentic AI to open new opportunities for enterprises: IBM",
+      "description": "[THE HINDU BUSINESS LINE] In an interview with businessline, Agarwal discussed the growing importance of post-quantum cryptography, concerns surrounding AI agents, and the technology trends likely to shape enterprise investments in 2027.",
+      "url": "https://www.thehindubusinessline.com/info-tech/quantum-computing-agentic-ai-to-open-new-opportunities-for-enterprises-ibms-gaurav-agarwal/article71838515.ece",
+      "date": "2026-12-21T07:46:20Z"
+    },
+    {
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "description": "[HUGGINGFACE] No intel summary available.",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "date": "2026-12-18T00:00:00Z"
+    },
+    {
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "description": "[HUGGINGFACE] No intel summary available.",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "date": "2026-12-17T19:24:18Z"
+    },
+    {
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "description": "[HUGGINGFACE] No intel summary available.",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "date": "2026-12-17T17:52:43Z"
+    },
+    {
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "description": "[HUGGINGFACE] No intel summary available.",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "date": "2026-12-17T00:00:00Z"
+    }
+  ]
 }
