@@ -1,59 +1,137 @@
 {
-    "title": "Neural Pulse",
-    "tagline": "The heartbeat of the AI frontier.",
-    "updated": "2026-12-22 18:07 UTC",
-    "news": [
-        {
-            "source": {
-                "id": "wired",
-                "name": "Wired"
-            },
-            "author": "Will Knight",
-            "title": "Amazon Says Its Open-Weight Ergo AI Model Is the \u2018Most Capable\u2019 to Date",
-            "description": "Ergo gives the US a homegrown open-weight model to compete with both China and proprietary AI labs.",
-            "url": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
-            "urlToImage": "https://media.wired.com/photos/6b0f028f18a8cf8c7ea0605b/16:9/w_2048,h_1152,c_limit/image%20(1).png",
-            "publishedAt": "2026-12-01T17:35:16Z",
-            "content": "Amazon today released what it claims is one of the world\u2019s most capable open-weight AI models to date, good enough to rival Chinese competitors\u2014and provide a powerful stateside alternative to OpenAI\u2019\u2026 [+5743 chars]"
-        },
-        {
-            "source": {
-                "id": "the-verge",
-                "name": "The Verge"
-            },
-            "author": "Hayden Field",
-            "title": "OpenAI thinks AI agents need to get simpler",
-            "description": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becomin\u2026",
-            "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
-            "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&strip=all&crop=0,10.732984293194,100,78.534031413613",
-            "publishedAt": "2026-12-16T16:34:02Z",
-            "content": "<ul><li></li><li></li><li></li></ul>\r\nThe company wants to expand agents reach in 2027, even as safety threats loom.\r\nThe company wants to expand agents reach in 2027, even as safety threats loom.\r\nb\u2026 [+6665 chars]"
-        },
-        {
-            "source": {
-                "id": "wired",
-                "name": "Wired"
-            },
-            "author": "Anthony Lydgate",
-            "title": "AI Has So Many Problems. Local AI Might Solve Them All",
-            "description": "Sick of worrying about hacks and privacy breaches and everything else bedeviling modern AI? Run your models locally instead\u2014free of corporate control.",
-            "url": "https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all/",
-            "urlToImage": "https://media.wired.com/photos/6b06f4d2c3af37e5a5191f64/16:9/w_2208,h_1242,c_limit/Local-AI-still.jpg",
-            "publishedAt": "2026-12-02T11:00:00Z",
-            "content": "\u201cUsually when people mention the incident, they just focus on \u2018Oh wow, agents can now hack,\u2019\u201d Loubna Ben Allal says. But Ben Allal, a research engineer at Hugging Face, is one of many who argue that \u2026 [+16268 chars]"
-        },
-        {
-            "source": {
-                "id": "the-verge",
-                "name": "The Verge"
-            },
-            "author": "Robert Hart",
-            "title": "States sue AI giants to halt \u2018ultrahazardous\u2019 AI development",
-            "description": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. The lawsuit, first re\u2026",
-            "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
-            "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STK470_AI_LAW_CVIRGINIA_C.jpg?quality=90&strip=all&crop=0,10.732984293194,100,78.534031413613",
-            "publishedAt": "2026-12-16T13:13:06Z",
-            "content": "<ul><li></li><li></li><li></li></ul>\r\nFour states argue AI giants including OpenAI, Anthropic, Google, Meta, and SpaceX are endangering the public by building systems they cant reliably control.\r\nFou\u2026 [+4297 chars]"
-        }
-    ]
+  "updated": "2026-12-22 18:41:05 UTC",
+  "news": [
+    {
+      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "description": "[TECHCRUNCH] Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "date": "2026-12-22T16:41:50Z"
+    },
+    {
+      "title": "Have your Muse talk to my Muse, and we\u2019ll get something on the calendar",
+      "description": "[TECHCRUNCH] Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+      "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+      "date": "2026-12-22T15:45:15Z"
+    },
+    {
+      "title": "Are we in the middle of the next crypto war?",
+      "description": "[TECHCRUNCH] Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls encryption.",
+      "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+      "date": "2026-12-22T15:00:00Z"
+    },
+    {
+      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+      "description": "[TECHCRUNCH] Meta\u2019s Muse faces an antitrust challenge in India just days after its debut.",
+      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+      "date": "2026-12-22T13:33:18Z"
+    },
+    {
+      "title": "OPINION | Should AI ethics and digital safety be part of every curriculum?",
+      "description": "[THE WEEK] Artificial intelligence tools and deepfakes are increasingly prevalent in Indian households, necessitating formal education on digital safety and ethics",
+      "url": "https://www.theweek.in/news/sci-tech/2026/12/22/guest-opinion-understanding-artificial-intelligence-beyond-usage.html",
+      "date": "2026-12-22T06:35:55Z"
+    },
+    {
+      "title": "Mumbai techie uses AI to create fake RailOne app, generates 65 railway tickets; here's how he got caught",
+      "description": "[TIMES OF INDIA] A 23-year-old IT professional from Mumbai's Vasai has reportedly been booked for using artificial intelligence to create a fake version of Indian",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/mumbai-techie-uses-ai-to-create-fake-railone-app-generates-65-railway-tickets-heres-how-he-got-caught/articleshow/136941669.cms",
+      "date": "2026-12-22T06:28:00Z"
+    },
+    {
+      "title": "NetDragon and Jiuzhou Culture Officially Established an AI Harness Joint Venture, Advancing the AI Ecosystem Co-Creation Strategy and Launching a Third Growth Engine",
+      "description": "[THE MANILA TIMES] HONG KONG, Dec. 22, 2026 /PRNewswire/ -- NetDragonWebsoft Holdings Limited ('NetDragon' or the 'Company'; Hong Kong Stock Code: 777), a global leader in building internet communities, is pleased to announce that it has entered into a joint venture...",
+      "url": "https://www.manilatimes.net/2026/12/22/tmt-newswire/pr-newswire/netdragon-and-jiuzhou-culture-officially-established-an-ai-harness-joint-venture-advancing-the-ai-ecosystem-co-creation-strategy-and-launching-a-third-growth-engine/2495879",
+      "date": "2026-12-22T06:24:04Z"
+    },
+    {
+      "title": "Inflation, AI and debt will test central bankers' mettle in 2027",
+      "description": "[THE DAILY STAR] Artificial intelligence has powered investment from American data centres to Japanese chipmaking equipment, becoming a major engine of global growth",
+      "url": "https://www.thedailystar.net/business/news/inflation-ai-and-debt-will-test-central-bankers-mettle-2027-4366821",
+      "date": "2026-12-22T06:21:51Z"
+    },
+    {
+      "title": "Anthropic unveils 2 new Claude AI models after delay over bioweapon risks",
+      "description": "[THE NATION] US artificial intelligence company Anthropic unveiled two new Claude models Monday after delaying the release of its flagship model over concerns that its advanced",
+      "url": "https://www.nation.com.pk/22-Dec-2026/anthropic-unveils-2-new-claude-ai-models-delay-bioweapon-risks",
+      "date": "2026-12-22T06:15:55Z"
+    },
+    {
+      "title": "US Congress unanimously passes act to curb AI chip transfers",
+      "description": "[THE WEEK] The Export Controls Modernisation Act was passed unanimously by the US Congress to prohibit the diversion and unauthorised export of advanced artificial intelligence semiconductors to strategic adversaries such as China",
+      "url": "https://www.theweek.in/news/world/2026/12/22/us-congress-unanimously-passes-act-to-curb-ai-chip-transfers1.html",
+      "date": "2026-12-22T06:15:22Z"
+    },
+    {
+      "title": "AI layoffs: Are companies using artificial intelligence to justify job cuts?",
+      "description": "[INDIA TODAY] As companies increasingly blame artificial intelligence for workforce reductions, economists are questioning whether AI is genuinely replacing jobs or becoming a convenient excuse for layoffs. Experts suggest businesses may be using AI-led...",
+      "url": "https://www.indiatoday.in/jobs/in-focus/story/ai-layoffs-are-companies-using-artificial-intelligence-to-justify-job-cuts-educ-3066457-2026-12-22",
+      "date": "2026-12-22T06:12:07Z"
+    },
+    {
+      "title": "AI-led business transformation to drive enterprise value, make human leadership critical for future workforce: McKinsey",
+      "description": "[LIVEMINT] Businesses that fundamentally redesign their operations around artificial intelligence (AI) are more likely to generate meaningful value than those relying on conventional automation, with leadership, human judgment and decision-making emerging as...",
+      "url": "https://www.livemint.com/technology/ailed-business-transformation-to-drive-enterprise-value-make-human-leadership-critical-for-future-workforce-mckinsey-11797919113816.html",
+      "date": "2026-12-22T05:58:33Z"
+    },
+    {
+      "title": "led business transformation to drive enterprise value, make human leadership critical for future workforce: McKinsey",
+      "description": "[THE TRIBUNE] Businesses that fundamentally redesign their operations around artificial intelligence (AI) are more likely to generate meaningful value than those relying on conventional automation, with leadership, human judgment and decision-making emerging as...",
+      "url": "https://www.tribuneindia.com/news/business/ai-led-business-transformation-to-drive-enterprise-value-make-human-leadership-critical-for-future-workforce-mckinsey/",
+      "date": "2026-12-22T05:58:28Z"
+    },
+    {
+      "title": "You Can Completely Reinvent Yourself Before the AI Wave Wipes Out Your Career",
+      "description": "[NATURAL NEWS] Worried About Being Replaced? You Can Completely Reinvent Yourself with the Help of AI Tools Artificial intelligence is not coming for your job in some distant, hypothetical future. It is taking jobs right now, this year, across thousands of...",
+      "url": "https://www.naturalnews.com/2026-12-22-you-can-reinvent-yourself-before-ai-wave.html",
+      "date": "2026-12-22T05:55:10Z"
+    },
+    {
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis \u2014then cashing in on it",
+      "description": "[TECHCRUNCH] In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+      "date": "2026-12-21T21:55:48Z"
+    },
+    {
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "description": "[TECHCRUNCH] Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "date": "2026-12-21T21:35:40Z"
+    },
+    {
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "description": "[HUGGINGFACE] No intel summary available.",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "date": "2026-12-21T18:12:39Z"
+    },
+    {
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "description": "[HUGGINGFACE] No intel summary available.",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "date": "2026-12-21T17:08:49Z"
+    },
+    {
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "description": "[HUGGINGFACE] No intel summary available.",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "date": "2026-12-18T00:00:00Z"
+    },
+    {
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "description": "[HUGGINGFACE] No intel summary available.",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "date": "2026-12-17T19:24:18Z"
+    },
+    {
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "description": "[HUGGINGFACE] No intel summary available.",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "date": "2026-12-17T17:52:43Z"
+    },
+    {
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "description": "[HUGGINGFACE] No intel summary available.",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "date": "2026-12-17T00:00:00Z"
+    }
+  ]
 }
