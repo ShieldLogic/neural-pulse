@@ -1,72 +1,137 @@
 {
-    "title": "Neural Pulse",
-    "tagline": "The heartbeat of the AI frontier.",
-    "updated": "2026-12-24 17:52 UTC",
-    "news": [
-        {
-            "source": {
-                "id": "wired",
-                "name": "Wired"
-            },
-            "author": "Will Knight",
-            "title": "Amazon Says Its Open-Weight Ergo AI Model Is the \u2018Most Capable\u2019 to Date",
-            "description": "Ergo gives the US a homegrown open-weight model to compete with both China and proprietary AI labs.",
-            "url": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
-            "urlToImage": "https://media.wired.com/photos/6b0f028f18a8cf8c7ea0605b/16:9/w_2048,h_1152,c_limit/image%20(1).png",
-            "publishedAt": "2026-12-01T17:35:16Z",
-            "content": "Amazon today released what it claims is one of the world\u2019s most capable open-weight AI models to date, good enough to rival Chinese competitors\u2014and provide a powerful stateside alternative to OpenAI\u2019\u2026 [+5743 chars]"
-        },
-        {
-            "source": {
-                "id": "the-verge",
-                "name": "The Verge"
-            },
-            "author": "Hayden Field",
-            "title": "OpenAI thinks AI agents need to get simpler",
-            "description": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becomin\u2026",
-            "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
-            "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&strip=all&crop=0,10.732984293194,100,78.534031413613",
-            "publishedAt": "2026-12-16T16:34:02Z",
-            "content": "<ul><li></li><li></li><li></li></ul>\r\nThe company wants to expand agents reach in 2027, even as safety threats loom.\r\nThe company wants to expand agents reach in 2027, even as safety threats loom.\r\nb\u2026 [+6665 chars]"
-        },
-        {
-            "source": {
-                "id": "wired",
-                "name": "Wired"
-            },
-            "author": "Anthony Lydgate",
-            "title": "AI Has So Many Problems. Local AI Might Solve Them All",
-            "description": "Sick of worrying about hacks and privacy breaches and everything else bedeviling modern AI? Run your models locally instead\u2014free of corporate control.",
-            "url": "https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all/",
-            "urlToImage": "https://media.wired.com/photos/6b06f4d2c3af37e5a5191f64/16:9/w_2208,h_1242,c_limit/Local-AI-still.jpg",
-            "publishedAt": "2026-12-02T11:00:00Z",
-            "content": "\u201cUsually when people mention the incident, they just focus on \u2018Oh wow, agents can now hack,\u2019\u201d Loubna Ben Allal says. But Ben Allal, a research engineer at Hugging Face, is one of many who argue that \u2026 [+16268 chars]"
-        },
-        {
-            "source": {
-                "id": "the-verge",
-                "name": "The Verge"
-            },
-            "author": "Robert Hart",
-            "title": "Mathematicians challenge OpenAI to show its receipts",
-            "description": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even giv\u2026",
-            "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
-            "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS537_AI_MATH_8.jpg?quality=90&strip=all&crop=0,10.732984293194,100,78.534031413613",
-            "publishedAt": "2026-12-22T19:54:24Z",
-            "content": "<ul><li></li><li></li><li></li></ul>\r\nSome tell The Verge they dont believe anyone at AI companies understands what their models are producing.\r\nSome tell The Verge they dont believe anyone at AI com\u2026 [+7846 chars]"
-        },
-        {
-            "source": {
-                "id": "the-verge",
-                "name": "The Verge"
-            },
-            "author": "Robert Hart",
-            "title": "States sue AI giants to halt \u2018ultrahazardous\u2019 AI development",
-            "description": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. The lawsuit, first re\u2026",
-            "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
-            "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STK470_AI_LAW_CVIRGINIA_C.jpg?quality=90&strip=all&crop=0,10.732984293194,100,78.534031413613",
-            "publishedAt": "2026-12-16T13:13:06Z",
-            "content": "<ul><li></li><li></li><li></li></ul>\r\nFour states argue AI giants including OpenAI, Anthropic, Google, Meta, and SpaceX are endangering the public by building systems they cant reliably control.\r\nFou\u2026 [+4297 chars]"
-        }
-    ]
+  "updated": "2026-12-24 19:45:10 UTC",
+  "news": [
+    {
+      "title": "Why tech made us feel insane this year",
+      "description": "[TECHCRUNCH] The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "date": "2026-12-24T16:01:28Z"
+    },
+    {
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "description": "[TECHCRUNCH] Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "date": "2026-12-24T15:00:00Z"
+    },
+    {
+      "title": "How could US chip laws impact China and global trade?",
+      "description": "[BANGKOK POST] NEW YORK - US legislation passed by Congress this week cracks down on Chinese access to advanced American chips used to train cutting-edge artificial intelligence systems.",
+      "url": "https://www.bangkokpost.com/business/general/3378211/how-could-us-chip-laws-impact-china-and-global-trade",
+      "date": "2026-12-24T07:45:00Z"
+    },
+    {
+      "title": "SEC asks Anthropic to use super intelligence in IPO paperwork",
+      "description": "[NEWSBYTES] Anthropic was asked by the SEC to replace artificial intelligence with Trump\u2019s preferred term, super intelligence, in its IPO filing to align with federal directives.",
+      "url": "https://www.newsbytesapp.com/news/business/sec-asks-anthropic-to-use-super-intelligence-in-ipo-paperwork/tldr",
+      "date": "2026-12-24T07:43:56Z"
+    },
+    {
+      "title": "Adani International School hosts AARAMBH 2026; students explore role of AI, technology in sustainable future",
+      "description": "[DEVDISCOURSE] Adani International School (ADIS), Shantigram, hosted AARAMBH 2026, Gujarat's first student-led International Baccalaureate (IB) Festival of Hope, bringing together more than 150 students from nine schools across India to explore how artificial...",
+      "url": "https://www.devdiscourse.com/article/headlines/4025541-adani-international-school-hosts-aarambh-2026-students-explore-role-of-ai-technology-in-sustainable-future",
+      "date": "2026-12-24T07:43:08Z"
+    },
+    {
+      "title": "Japan's central bank chief flags AI as key factor in rate hike decisions",
+      "description": "[NIKKEI ASIA] TOKYO (Kyodo) -- Bank of Japan Gov. Kazuo Ueda said Thursday that developments surrounding artificial intelligence are among the key factors the centr",
+      "url": "https://asia.nikkei.com/economy/bank-of-japan/japan-s-central-bank-chief-flags-ai-as-key-factor-in-rate-hike-decisions",
+      "date": "2026-12-24T07:40:20Z"
+    },
+    {
+      "title": "AI And Computational Thinking Books Launched For CBSE Class 3 To 8 Students",
+      "description": "[NEWS18] The series aims to introduce students to computational thinking, problem-solving and the applications of artificial intelligence at an early stage of their education.",
+      "url": "https://www.news18.com/education-career/ai-and-computational-thinking-books-launched-for-cbse-class-3-to-8-students-10481494.html",
+      "date": "2026-12-24T07:36:04Z"
+    },
+    {
+      "title": "Why US intelligence agencies are sharing information about China's AI capabilities with OpenAI, Anthropic and other leading technology companies",
+      "description": "[TIMES OF INDIA] The US intelligence community is sharing information about China's artificial intelligence programmes with leading American technology companies, bringing",
+      "url": "https://timesofindia.indiatimes.com/technology/aiq/why-us-intelligence-agencies-are-sharing-information-about-chinas-ai-capabilities-with-openai-anthropic-and-other-leading-technology-companies/articleshow/136979659.cms",
+      "date": "2026-12-24T07:30:00Z"
+    },
+    {
+      "title": "Japan Has A New Word For Fear Of Losing Your Job To AI, It's 'Gyurareru'",
+      "description": "[NDTV.COM] Japan has selected 'gyurareru' as its New Word of the Year 2026. The expression describes the growing fear of losing jobs to artificial intelligence as machines increasingly take over tasks performed by humans.",
+      "url": "https://www.ndtv.com/feature/japan-has-a-new-word-for-fear-of-losing-your-job-to-ai-its-gyurareru-12507482",
+      "date": "2026-12-24T07:20:48Z"
+    },
+    {
+      "title": "$30 AI hacks and virtual weddings: The messy rise of Agentic AI",
+      "description": "[THE FINANCIAL EXPRESS] AI agents are increasingly automating cyberattacks and operational tasks with minimal human oversight, revealing significant cybersecurity risks and vulnerabilities in financial institutions and tech companies like OpenAI and Microsoft.",
+      "url": "https://www.financialexpress.com/life/technology/30-ai-hacks-and-virtual-weddings-the-messy-rise-of-agentic-ai/4418446/",
+      "date": "2026-12-24T07:14:28Z"
+    },
+    {
+      "title": "AI infrastructure deals set to accelerate in 2027 despite higher funding costs: Morgan Stanley",
+      "description": "[THE ECONOMIC TIMES] Investment activity in artificial intelligence data centres and supporting infrastructure is expected to accelerate in 2027 despite higher financing costs, as demand for computing capacity continues to drive expansion, according to Morgan Stanley.",
+      "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-infrastructure-deals-set-to-accelerate-in-2027-despite-higher-funding-costs-morgan-stanley/articleshow/137006624.cms",
+      "date": "2026-12-24T07:08:47Z"
+    },
+    {
+      "title": "AI infrastructure deals set to accelerate in 2027 despite higher funding costs: Morgan Stanley",
+      "description": "[THE TRIBUNE] Investment activity in artificial intelligence data centres and supporting infrastructure is expected to accelerate in 2027 despite higher financing costs, as demand for computing capacity continues to drive expansion, according to Morgan Stanley.",
+      "url": "https://www.tribuneindia.com/news/business/ai-infrastructure-deals-set-to-accelerate-in-2027-despite-higher-funding-costs-morgan-stanley/",
+      "date": "2026-12-24T06:57:44Z"
+    },
+    {
+      "title": "Sam Altman proposes a new federal agency, says AI safety \u2018requires the attention of the federal government\u2019",
+      "description": "[TECHCRUNCH] \"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "date": "2026-12-23T22:19:38Z"
+    },
+    {
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "description": "[TECHCRUNCH] Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "date": "2026-12-23T18:51:10Z"
+    },
+    {
+      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "description": "[TECHCRUNCH] Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "date": "2026-12-23T18:12:10Z"
+    },
+    {
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "description": "[TECHCRUNCH] AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "date": "2026-12-23T16:43:29Z"
+    },
+    {
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "description": "[HUGGINGFACE] No intel summary available.",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "date": "2026-12-21T18:12:39Z"
+    },
+    {
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "description": "[HUGGINGFACE] No intel summary available.",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "date": "2026-12-21T17:08:49Z"
+    },
+    {
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "description": "[HUGGINGFACE] No intel summary available.",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "date": "2026-12-18T00:00:00Z"
+    },
+    {
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "description": "[HUGGINGFACE] No intel summary available.",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "date": "2026-12-17T19:24:18Z"
+    },
+    {
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "description": "[HUGGINGFACE] No intel summary available.",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "date": "2026-12-17T17:52:43Z"
+    },
+    {
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "description": "[HUGGINGFACE] No intel summary available.",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "date": "2026-12-17T00:00:00Z"
+    }
+  ]
 }
